@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-learning-attachment"
+description = "Enables the learning_attachment command without any pre-configured scope."
+commands.allow = ["learning_attachment"]
+
+[[permission]]
+identifier = "deny-learning-attachment"
+description = "Denies the learning_attachment command without any pre-configured scope."
+commands.deny = ["learning_attachment"]

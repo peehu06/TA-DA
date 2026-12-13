@@ -1,0 +1,277 @@
+:root[data-preset="forest"],
+.theme-sample[data-theme="dark"][data-preset="forest"] {
+  --bg: #12221d;
+  --sidebar: #152721;
+  --surface: #192d27;
+  --surface-raised: #21382f;
+  --surface-hover: #294438;
+  --text: #effbe9;
+  --body: #deefe3;
+  --muted: #accbb9;
+  --accent: #abebbd;
+  --blush: #e9d8ac;
+  --green: #abebbd;
+  --starlight: #e9d8ac;
+  --line: #37564a;
+  --line-strong: #6c9483;
+  --primary-bg: #b4e8bd;
+  --primary-text: #112c23;
+  --danger: #ffbdbe;
+  --hero-bg: linear-gradient(110deg, #203c30, #2a4a3e, #3a5341);
+  --hero-line: #68816a;
+}
+:root[data-theme="light"][data-preset="peach"]:not([data-contrast="high"]),
+.theme-sample[data-theme="light"][data-preset="peach"] {
+  --bg: #f9ebe7;
+  --sidebar: #fff4ee;
+  --surface: #fff8f2;
+  --surface-raised: #faece5;
+  --surface-hover: #f4ded7;
+  --text: #4d2928;
+  --body: #573835;
+  --muted: #77534c;
+  --accent: #8b4351;
+  --blush: #873e43;
+  --green: #36634d;
+  --starlight: #78452c;
+  --line: #e1c5bc;
+  --line-strong: #a97970;
+  --primary-bg: #8c4657;
+  --primary-text: #fff8f4;
+  --danger: #862a43;
+  --hero-bg: linear-gradient(112deg, #fbe6dc, #f4d0c5, #dfacac);
+  --hero-line: #be8c87;
+}
+:root[data-contrast="high"] {
+  --bg: #111019;
+  --sidebar: #111019;
+  --surface: #191724;
+  --surface-raised: #241f33;
+  --surface-hover: #2d2740;
+  --text: #fff;
+  --body: #fff;
+  --muted: #eee7fa;
+  --accent: #f4d9ff;
+  --line: #b9a5d2;
+  --line-strong: #d2bce9;
+  --hero-bg: var(--surface);
+}
+:root[data-theme="light"][data-contrast="high"] {
+  --bg: #fff;
+  --sidebar: #fff;
+  --surface: #fff;
+  --surface-raised: #f1e9f4;
+  --surface-hover: #ede3ef;
+  --text: #201429;
+  --body: #201429;
+  --muted: #41294e;
+  --accent: #532169;
+  --line: #654a72;
+  --line-strong: #533361;
+}
+:root[data-contrast="high"] :focus-visible {
+  outline-width: 3px;
+}
+:root[data-text-size="large"] {
+  font-size: 112.5%;
+  --studio-body-size: 16px;
+}
+:root[data-text-size="larger"] {
+  font-size: 125%;
+  --studio-body-size: 18px;
+}
+:root[data-text-size] body {
+  font-size: var(--studio-body-size, 14px);
+}
+.studio-background {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background-position: center;
+  background-size: cover;
+  opacity: 0.16;
+  pointer-events: none;
+}
+.avatar {
+  overflow: hidden;
+}
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.avatar img.sticker {
+  width: 78%;
+  height: 78%;
+  object-fit: contain;
+}
+.studio-header {
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  align-items: center;
+  background-image: var(--hero-bg);
+}
+.studio-header svg {
+  color: var(--accent);
+  flex: none;
+}
+.studio-header p {
+  margin-top: 0.55rem;
+  color: var(--body);
+}
+.compact-focus .topbar,
+.compact-focus .sidebar,
+.compact-focus .focus-aside,
+.compact-focus .focus-history {
+  display: none;
+}
+.app-shell.compact-focus {
+  grid-template-columns: minmax(0, 1fr);
+}
+.compact-focus .main-content {
+  padding: 1rem;
+}
+.studio-app-icon {
+  width: 4.5rem;
+  height: 4.5rem;
+  object-fit: contain;
+}
+.privacy-items {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  overflow-wrap: anywhere;
+}
+.studio-nav,
+.studio-fields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: end;
+}
+.studio-form {
+  display: grid;
+  gap: var(--gap);
+}
+.studio-form h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.studio-form h2 svg {
+  color: var(--accent);
+  flex: none;
+}
+.studio-fields > label {
+  flex: 1 1 11rem;
+}
+.studio-fields input[type="color"] {
+  min-height: 2.5rem;
+}
+.studio-presets {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+  gap: 0.65rem;
+}
+.studio-preset[aria-pressed="true"] {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.studio-image img {
+  width: min(100%, 11rem);
+  max-height: 6rem;
+  object-fit: cover;
+  border-radius: var(--radius-control);
+}
+.studio-save {
+  flex-wrap: wrap;
+}
+.studio-shortcuts {
+  display: grid;
+  gap: 0.5rem;
+}
+.studio-shortcuts dt {
+  font-weight: 700;
+}
+.studio-shortcuts dd {
+  color: var(--muted);
+  margin: 0;
+}
+.shooting-star {
+  position: absolute;
+  top: 9%;
+  right: 17%;
+  width: 90px;
+  height: 1px;
+  transform: rotate(-34deg);
+  background: linear-gradient(90deg, transparent, var(--accent));
+  animation: studio-streak 20s linear infinite;
+}
+@keyframes studio-streak {
+  0%,
+  72%,
+  100% {
+    opacity: 0;
+    translate: 60px -45px;
+  }
+  75% {
+    opacity: 0.7;
+  }
+  80% {
+    opacity: 0;
+    translate: -100px 60px;
+  }
+}
+@keyframes studio-float {
+  to {
+    translate: 0 -6px;
+  }
+}
+:root[data-effects="subtle"]:not([data-no-stickers]) .moon-sticker {
+  animation: studio-float 8s ease-in-out infinite alternate;
+}
+:root[data-effects="enhanced"]:not([data-no-stickers]) .moon-sticker {
+  animation: studio-float 4s ease-in-out infinite alternate;
+}
+:root:not([data-no-hover]):not([data-effects="off"]) .stat-card {
+  transition: translate var(--ease);
+}
+@media (hover: hover) {
+  :root:not([data-no-hover]):not([data-effects="off"]) .stat-card:hover {
+    translate: 0 -2px;
+  }
+}
+:root[data-no-starfield] .starfield,
+:root[data-background="plain"] .starfield,
+:root[data-no-artwork]
+  :is(.celestial-art, .universe-illustration, .heading-art),
+:root[data-no-celebration] .task-sparkle,
+:root[data-effects="off"] :is(.shooting-star, .task-sparkle) {
+  display: none;
+}
+:root[data-no-twinkle] .twinkle,
+:root[data-no-transitions] .page,
+:root[data-effects="off"] :is(.starfield, .twinkle, .moon-sticker, .page) {
+  animation: none;
+}
+:root[data-effects="off"] :is(.sky-constellation, .sky-cloud, .sky-sticker),
+:root[data-no-stickers] .sky-sticker,
+:root[data-contrast="high"] .starfield {
+  display: none;
+}
+:root[data-motion="reduced"] .shooting-star {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .shooting-star {
+    display: none;
+  }
+}
+@media (max-width: 540px) {
+  .studio-nav {
+    gap: 0.4rem;
+  }
+  .studio-nav .button {
+    white-space: normal;
+    padding-inline: 0.65rem;
+  }
+}

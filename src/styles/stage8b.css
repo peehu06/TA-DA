@@ -1,0 +1,439 @@
+.dialog-content {
+  overscroll-behavior: contain;
+  scroll-padding-block: 1rem;
+}
+.dialog-discard {
+  margin-top: 14px;
+  padding: 12px;
+  border: 1px solid var(--danger);
+  border-radius: var(--radius-control);
+  background: color-mix(in srgb, var(--danger) 8%, var(--surface));
+}
+.dialog-discard p {
+  margin-bottom: 8px;
+  color: var(--text);
+  font-weight: 700;
+}
+.dialog-discard .form-actions {
+  flex-wrap: wrap;
+}
+
+@media (max-width: 900px), (pointer: coarse) {
+  /* Settings is a long, single-column page inside the shell's grid. Give its
+     implicit content track an explicit shrinkable minimum so a settings card
+     cannot size the document from its min-content width. */
+  .page:has(.studio-directory) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .page:has(.studio-directory) > *,
+  .page:has(.studio-directory) .studio-form > * {
+    min-width: 0;
+  }
+  .page:has(.studio-directory) .button {
+    min-width: 0;
+    min-height: 44px;
+    white-space: normal;
+  }
+  .page:has(.studio-directory) .icon-button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .page:has(.studio-directory) .text-link {
+    min-height: 44px;
+    white-space: normal;
+  }
+  .page:has(.studio-directory)
+    .form-stack
+    :is(input:not([type="checkbox"]), textarea, select),
+  .page:has(.studio-directory) .moon-field :is(input, select) {
+    min-height: 44px;
+    font-size: 16px;
+  }
+  .page:has(.studio-directory) .form-stack textarea {
+    min-height: 82px;
+  }
+  .page:has(.studio-directory) .moon-check {
+    min-height: 44px;
+    padding-block: 4px;
+  }
+
+  .form-stack .checkbox-label {
+    min-height: 44px;
+    gap: 9px;
+    align-items: center;
+  }
+  .form-stack input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    flex: none;
+  }
+  .studio-form :is(input:not([type="checkbox"]), textarea, select) {
+    min-height: 44px;
+    font-size: 16px;
+  }
+  .studio-form textarea {
+    min-height: 82px;
+  }
+  .studio-form input[type="range"] {
+    min-height: 44px;
+  }
+  .studio-form input[type="color"] {
+    min-height: 48px;
+    width: 100%;
+  }
+  .universe-hero {
+    min-height: 0;
+  }
+  .universe-hero-copy {
+    padding: 18px 18px 0;
+  }
+  .universe-hero-copy h1 {
+    font-size: clamp(1.8rem, 7vw, 2.4rem);
+  }
+  .universe-illustration {
+    height: 118px;
+    max-height: 118px;
+  }
+  .universe-illustration svg {
+    height: 118px;
+  }
+  .universe-widget-heading .button,
+  .universe-layout-list .icon-button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .universe-layout-list li {
+    gap: 8px;
+  }
+
+  .task-panel {
+    padding: 10px;
+  }
+  .task-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .task-views {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    scrollbar-width: thin;
+    padding: 2px 1px 6px;
+  }
+  .task-views button {
+    flex: none;
+    min-height: 44px;
+    padding-inline: 12px;
+    white-space: nowrap;
+  }
+  .task-tools {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 7px;
+    width: 100%;
+  }
+  .task-tools .search-field {
+    width: 100%;
+    min-height: 44px;
+  }
+  .task-tools .search-field input {
+    min-height: 42px;
+  }
+  .sort-field {
+    min-height: 44px;
+    min-width: 0;
+    padding-inline: 8px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-control);
+    background: var(--surface);
+  }
+  .sort-field select {
+    max-width: 132px;
+    min-height: 42px;
+  }
+  .task-filter-details {
+    grid-column: 1 / -1;
+    position: relative;
+  }
+  .task-filter-details > summary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-height: 44px;
+    padding: 6px 12px;
+    list-style: none;
+    cursor: pointer;
+  }
+  .task-filter-details > summary::-webkit-details-marker {
+    display: none;
+  }
+  .task-filter-count {
+    display: inline-grid;
+    min-width: 22px;
+    height: 22px;
+    place-items: center;
+    border-radius: 999px;
+    color: var(--primary-text);
+    background: var(--primary-bg);
+    font-size: 0.75rem;
+  }
+  .task-filter-panel {
+    display: grid;
+    gap: 10px;
+    padding: 12px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-control);
+    background: var(--surface-raised);
+  }
+  .task-filter-panel label {
+    display: grid;
+    gap: 5px;
+    color: var(--text);
+    font-weight: 700;
+  }
+  .task-filter-panel select {
+    min-height: 44px;
+  }
+  .task-checkbox {
+    width: 44px;
+    height: 44px;
+  }
+  .task-actions {
+    display: flex;
+    gap: 4px;
+  }
+  .task-actions .icon-button {
+    width: 44px;
+    min-width: 44px;
+    height: 44px;
+  }
+  .task-row {
+    gap: 8px;
+    padding-block: 10px;
+  }
+  .task-actions {
+    display: flex;
+    gap: 4px;
+    flex: none;
+  }
+
+  .reminder-views button,
+  .reminder-actions .icon-button,
+  .reminder-actions .button {
+    min-height: 44px;
+  }
+  .reminder-actions .icon-button {
+    width: 44px;
+    min-width: 44px;
+  }
+  .reminder-actions .button {
+    padding-inline: 12px;
+    font-size: 0.84rem;
+  }
+  .reminder-delivery-limit {
+    max-width: 48rem;
+    overflow-wrap: anywhere;
+  }
+  .reminder-copy {
+    overflow-wrap: anywhere;
+  }
+
+  .studio-directory-group {
+    padding: 14px;
+  }
+  .studio-directory-group .studio-nav {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 7px;
+  }
+  .studio-directory-group .studio-nav .button {
+    justify-content: flex-start;
+    min-width: 0;
+    min-height: 44px;
+    padding: 8px 10px;
+    text-align: start;
+    overflow-wrap: anywhere;
+  }
+  .studio-presets {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .studio-save {
+    position: sticky;
+    z-index: 2;
+    bottom: calc(64px + env(safe-area-inset-bottom));
+    align-items: center;
+    padding: 10px;
+    border: 1px solid var(--line-strong);
+    background: color-mix(in srgb, var(--surface) 96%, transparent);
+    box-shadow: 0 8px 20px color-mix(in srgb, var(--text) 12%, transparent);
+    backdrop-filter: blur(14px);
+  }
+  .studio-save .button {
+    min-height: 44px;
+  }
+  .studio-nav .button,
+  .studio-fields .button {
+    min-height: 44px;
+  }
+
+  .dialog-content {
+    top: auto;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    transform: none;
+    width: 100%;
+    max-width: none;
+    max-height: calc(100dvh - env(safe-area-inset-top) - 8px);
+    padding: 22px max(16px, env(safe-area-inset-right))
+      calc(16px + env(safe-area-inset-bottom))
+      max(16px, env(safe-area-inset-left));
+    border-inline: 0;
+    border-bottom: 0;
+    border-radius: 22px 22px 0 0;
+    scroll-padding-bottom: 82px;
+  }
+  .dialog-close {
+    top: 11px;
+    right: max(12px, env(safe-area-inset-right));
+    width: 44px;
+    min-width: 44px;
+    height: 44px;
+  }
+  .dialog-content .form-stack input:not([type="checkbox"]),
+  .dialog-content .form-stack textarea,
+  .dialog-content .form-stack select {
+    min-height: 44px;
+    font-size: 16px;
+  }
+  .dialog-content .form-stack textarea {
+    min-height: 82px;
+  }
+  .dialog-content .form-actions {
+    position: sticky;
+    z-index: 1;
+    bottom: calc(-16px - env(safe-area-inset-bottom));
+    flex-wrap: wrap;
+    padding-block: 10px calc(12px + env(safe-area-inset-bottom));
+    background: var(--surface);
+  }
+  .dialog-content .form-actions .button {
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 600px) {
+  .task-row {
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr) auto;
+    align-items: start;
+    column-gap: 7px;
+    row-gap: 5px;
+  }
+  .task-checkbox {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+  }
+  .task-text {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .task-row > .priority {
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: end;
+  }
+  .task-actions {
+    grid-column: 2 / 4;
+    grid-row: 2;
+    justify-content: flex-end;
+  }
+  .reminder-views {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .reminder-views button {
+    min-width: 0;
+    padding-inline: 6px;
+    line-height: 1.2;
+  }
+  .reminder-list > li {
+    gap: 8px;
+    padding: 12px;
+  }
+  .reminder-actions {
+    flex: 1 0 100%;
+    justify-content: flex-end;
+    margin-inline-start: 40px;
+  }
+  .weekday-options {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .weekday-options legend {
+    grid-column: 1 / -1;
+  }
+  .weekday-options label {
+    justify-content: center;
+    min-width: 0;
+    min-height: 44px;
+    gap: 5px;
+    padding: 5px 3px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--surface);
+  }
+  .weekday-options label:has(input:checked) {
+    border-color: var(--accent);
+    background: color-mix(in srgb, var(--accent) 12%, var(--surface));
+  }
+  .weekday-options input {
+    width: 18px;
+    height: 18px;
+    margin: 0;
+  }
+  .notification-windows {
+    align-items: stretch;
+  }
+}
+
+@media (max-width: 360px) {
+  .studio-directory-group .studio-nav {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .task-tools {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .sort-field {
+    justify-content: flex-start;
+  }
+  .sort-field select {
+    flex: 1;
+    max-width: none;
+  }
+  .dialog-content {
+    padding-top: 18px;
+  }
+}
+
+@media (forced-colors: active) {
+  .task-filter-panel,
+  .dialog-discard,
+  .studio-save {
+    border: 1px solid CanvasText;
+    background: Canvas;
+  }
+  .weekday-options label:has(input:checked) {
+    outline: 2px solid Highlight;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .studio-save {
+    backdrop-filter: none;
+  }
+}

@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-workspace-cancel-requests"
+description = "Enables the workspace_cancel_requests command without any pre-configured scope."
+commands.allow = ["workspace_cancel_requests"]
+
+[[permission]]
+identifier = "deny-workspace-cancel-requests"
+description = "Denies the workspace_cancel_requests command without any pre-configured scope."
+commands.deny = ["workspace_cancel_requests"]

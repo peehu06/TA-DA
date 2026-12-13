@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-journey-private"
+description = "Enables the journey_private command without any pre-configured scope."
+commands.allow = ["journey_private"]
+
+[[permission]]
+identifier = "deny-journey-private"
+description = "Denies the journey_private command without any pre-configured scope."
+commands.deny = ["journey_private"]

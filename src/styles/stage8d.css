@@ -1,0 +1,263 @@
+/* Mobile refinements for the creative and learning pages. */
+.page:has(.dream-page)
+  :is(
+    .dream-page,
+    .dream-workspace,
+    .dream-editor-grid,
+    .dream-stage,
+    .dream-tools
+  ),
+.page:has(.learning-hero.course) .learning-stack,
+.page:has(.learning-hero.skill) .learning-stack {
+  min-width: 0;
+}
+
+.dream-mobile-tools,
+.dream-mobile-zoom {
+  display: none;
+}
+
+.dream-sticker-search {
+  display: grid;
+  min-width: 0;
+  gap: 5px;
+}
+
+.dream-sticker-search input {
+  width: 100%;
+  min-width: 0;
+}
+
+.learning-revision-day-select {
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  min-height: 28px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  color: inherit;
+  text-align: start;
+  background: transparent;
+  cursor: pointer;
+}
+
+.learning-revision-day-select[aria-pressed="true"] {
+  color: var(--text);
+}
+
+.learning-revision-day-select[aria-pressed="true"] time {
+  color: var(--text);
+  outline: 2px solid var(--accent);
+}
+
+.learning-revision-day-select:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+@media (max-width: 900px), (pointer: coarse) {
+  .page:has(.dream-page) .dream-mobile-tools {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 7px;
+    min-width: 0;
+    max-width: 100%;
+    overflow-x: auto;
+    padding: 2px 1px 6px;
+    overscroll-behavior-inline: contain;
+    scrollbar-width: thin;
+  }
+
+  .page:has(.dream-page) .dream-mobile-tools > * {
+    flex: 0 0 auto;
+    min-height: 44px;
+  }
+
+  .learning-revision-day-select {
+    min-height: 44px;
+  }
+
+  .page:has(.dream-page) .dream-desktop-tools,
+  .page:has(.dream-page) .dream-zoom {
+    display: none;
+  }
+
+  .page:has(.dream-page) .dream-mobile-zoom {
+    display: flex;
+    min-width: 0;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+
+  .page:has(.dream-page) .dream-mobile-zoom .icon-button {
+    width: 44px;
+    height: 44px;
+    flex: 0 0 44px;
+  }
+
+  .page:has(.dream-page) .dream-mobile-zoom output {
+    min-width: 3.5ch;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .page:has(.dream-page) .dream-mobile-zoom .button {
+    min-height: 44px;
+  }
+
+  .page:has(.dream-page) .dream-touch-mode[aria-pressed="true"] {
+    border-color: var(--accent);
+    background: color-mix(in srgb, var(--accent) 15%, var(--surface));
+  }
+
+  .page:has(.dream-page) .dream-board-scroll {
+    max-height: min(68svh, 650px);
+    overscroll-behavior: auto;
+  }
+
+  .page:has(.dream-page) .dream-canvas.is-editable {
+    touch-action: auto;
+  }
+
+  .page:has(.dream-page) .dream-canvas.is-editable.is-moving {
+    touch-action: none;
+  }
+
+  .page:has(.dream-page) .dream-toolbar .icon-button,
+  .page:has(.dream-page) .dream-tools button,
+  .page:has(.dream-page) .dream-editor-grid button,
+  .page:has(.dream-page) .dream-page :is(button, a.button):not(.text-link) {
+    min-height: 44px;
+  }
+
+  .page:has(.dream-page) .dream-card-favorite {
+    width: 44px;
+    height: 44px;
+  }
+
+  .page:has(.dream-page) .dream-toolbar .icon-button {
+    width: 44px;
+    height: 44px;
+  }
+
+  .page:has(.dream-page) .dream-file {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .page:has(.dream-page) .dream-tools {
+    max-height: none;
+    overflow: visible;
+    scrollbar-gutter: auto;
+  }
+
+  .page:has(.dream-page) .dream-tools :is(input, select, textarea) {
+    min-height: 44px;
+  }
+
+  .page:has(.dream-page) .dream-tools input[type="checkbox"] {
+    min-height: 20px;
+  }
+
+  .page:has(.dream-page) .dream-check {
+    min-height: 44px;
+  }
+
+  .page:has(.dream-page) .dream-layers {
+    max-height: min(30vh, 230px);
+  }
+
+  .page:has(.learning-hero.course)
+    .learning-panel
+    :is(button, a.button):not(.text-link),
+  .page:has(.learning-hero.skill)
+    .learning-panel
+    :is(button, a.button):not(.text-link),
+  .page:has(.learning-hero.course) .learning-hero > :is(button, a.button),
+  .page:has(.learning-hero.skill) .learning-hero > :is(button, a.button) {
+    min-height: 44px;
+  }
+
+  .page:has(.learning-hero.course) .learning-actions .icon-button,
+  .page:has(.learning-hero.skill) .learning-actions .icon-button {
+    width: 44px;
+    height: 44px;
+  }
+
+  .page:has(.learning-hero.course) .learning-star,
+  .page:has(.learning-hero.skill) .learning-star {
+    width: 44px;
+    height: 44px;
+  }
+
+  .page:has(.learning-hero.course) .learning-choice-option,
+  .page:has(.learning-hero.skill) .learning-choice-option,
+  .page:has(.learning-hero.course) .learning-check,
+  .page:has(.learning-hero.skill) .learning-check {
+    min-height: 44px;
+  }
+
+  .page:has(.learning-hero.course) .learning-picker {
+    gap: 7px;
+  }
+
+  .page:has(.learning-hero.course) .learning-picker > button {
+    min-height: 44px;
+  }
+
+  .page:has(.learning-hero.course) .learning-revision-day {
+    padding: 8px;
+  }
+
+  .page:has(.learning-hero.course) .learning-row > div:first-child,
+  .page:has(.learning-hero.skill) .learning-row > div:first-child {
+    width: 100%;
+  }
+
+  .page:has(.learning-hero.course) .learning-row .learning-small,
+  .page:has(.learning-hero.skill) .learning-row .learning-small {
+    min-height: 44px;
+  }
+
+  .page:has(.learning-hero.skill) .learning-star-group ul {
+    gap: 8px;
+  }
+}
+
+@media (max-width: 380px) {
+  .page:has(.dream-page) .dream-stage {
+    padding: 8px;
+  }
+
+  .page:has(.dream-page) .dream-toolbar > .dream-row {
+    gap: 5px;
+  }
+
+  .page:has(.learning-hero.course) .learning-panel,
+  .page:has(.learning-hero.skill) .learning-panel {
+    padding: 13px;
+  }
+
+  .page:has(.learning-hero.course) .learning-revision-calendar {
+    gap: 6px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .learning-revision-day-select,
+  .learning-revision-day-select time {
+    scroll-behavior: auto;
+  }
+}
+
+@media (forced-colors: active) {
+  .learning-revision-day-select[aria-pressed="true"] time {
+    outline-color: Highlight;
+  }
+}

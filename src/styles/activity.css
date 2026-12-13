@@ -1,0 +1,244 @@
+.activity-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  overflow: hidden;
+  background-image: radial-gradient(
+    ellipse at 90% 80%,
+    color-mix(in srgb, #a78bfa 24%, transparent),
+    transparent 60%
+  );
+}
+.activity-hero h1 {
+  margin: 0;
+  font-size: clamp(2rem, 6vw, 3.25rem);
+}
+.activity-eyebrow,
+.activity-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 650;
+}
+.activity-eyebrow {
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+}
+.activity-indicator {
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  padding: 0.35rem 0.7rem;
+  width: fit-content;
+}
+.activity-illustration {
+  position: relative;
+  flex: 0 0 132px;
+  height: 112px;
+  color: #a78bfa;
+}
+.activity-monitor {
+  position: absolute;
+  left: 4px;
+  top: 6px;
+}
+.activity-moon {
+  position: absolute;
+  left: 45px;
+  top: 39px;
+}
+.activity-stars {
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+.activity-tabs,
+.activity-actions,
+.activity-fields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+.activity-fields {
+  align-items: end;
+}
+.activity-fields > label {
+  flex: 1 1 11rem;
+}
+.activity-fields input[type="color"] {
+  width: 100%;
+  min-height: 2.5rem;
+}
+.activity-status {
+  display: grid;
+  gap: 0.75rem;
+}
+.activity-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+  gap: 0.8rem;
+  margin: 0;
+}
+.activity-metrics div {
+  padding: 0.9rem;
+  border-radius: 0.75rem;
+  background: color-mix(in srgb, #a78bfa 13%, transparent);
+}
+.activity-metrics dd {
+  margin: 0.25rem 0 0;
+  font-size: 1.65rem;
+  font-weight: 650;
+}
+.activity-chart {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: 0.4rem;
+  padding: 0;
+  list-style: none;
+  text-align: center;
+}
+.activity-chart small {
+  font-size: 0.7rem;
+}
+.activity-bar {
+  display: flex;
+  flex-direction: column-reverse;
+  height: 8rem;
+  max-width: 3.5rem;
+  margin: 0 auto 0.4rem;
+  background: color-mix(in srgb, currentColor 8%, transparent);
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+.activity-bar span:first-child,
+.activity-legend span:first-child::before {
+  background: #a78bfa;
+}
+.activity-bar span:nth-child(2),
+.activity-legend span:nth-child(2)::before {
+  background: #94a3b8;
+}
+.activity-legend {
+  display: flex;
+  gap: 1rem;
+}
+.activity-legend span::before,
+.activity-swatch {
+  content: "";
+  display: inline-block;
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 50%;
+  margin-right: 0.45rem;
+}
+.activity-list {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.activity-list li {
+  display: flex;
+  gap: 0.65rem;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid color-mix(in srgb, currentColor 15%, transparent);
+  overflow-wrap: anywhere;
+}
+.activity-list li small {
+  display: block;
+}
+.activity-list li > label {
+  max-width: 100%;
+}
+.activity-status-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(1rem, 3vw, 2.25rem);
+  border-color: color-mix(in srgb, #a78bfa 28%, var(--line));
+  background-image: radial-gradient(
+    ellipse at 100% 0%,
+    color-mix(in srgb, #a78bfa 13%, transparent),
+    transparent 55%
+  );
+}
+.activity-status-panel h2 {
+  margin: 0;
+}
+.activity-status-panel .muted,
+.activity-status-panel .activity-status > p:not(.activity-indicator) {
+  max-width: 58ch;
+}
+.activity-status-kicker {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.73rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+}
+.activity-application-row {
+  align-items: center;
+}
+.activity-application-summary {
+  display: grid;
+  flex: 1 1 13rem;
+  gap: 0.6rem;
+  min-width: min(100%, 12rem);
+}
+.activity-application-meter {
+  height: 0.48rem;
+  overflow: hidden;
+  border-radius: 999px;
+  background: color-mix(in srgb, currentColor 10%, transparent);
+}
+.activity-application-meter span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #a78bfa, #f0abfc);
+}
+.activity-application-row > label {
+  flex: 0 1 14rem;
+}
+.activity-application-row select {
+  width: 100%;
+}
+.activity-chart li {
+  min-width: 0;
+}
+.activity-chart small {
+  display: block;
+  white-space: nowrap;
+}
+@media (max-width: 760px) {
+  .activity-status-panel {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 580px) {
+  .activity-hero {
+    gap: 0.5rem;
+  }
+  .activity-illustration {
+    flex-basis: 84px;
+    transform: scale(0.65);
+    transform-origin: 0 50%;
+  }
+  .activity-indicator span {
+    display: none;
+  }
+  .activity-chart {
+    grid-auto-columns: minmax(2rem, 1fr);
+    gap: 0.15rem;
+    margin-inline: -0.2rem;
+  }
+  .activity-chart small {
+    font-size: 0.62rem;
+  }
+  .activity-bar {
+    height: 6rem;
+  }
+}

@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-workspace-timer"
+description = "Enables the workspace_timer command without any pre-configured scope."
+commands.allow = ["workspace_timer"]
+
+[[permission]]
+identifier = "deny-workspace-timer"
+description = "Denies the workspace_timer command without any pre-configured scope."
+commands.deny = ["workspace_timer"]

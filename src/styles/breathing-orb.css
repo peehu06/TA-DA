@@ -1,0 +1,42 @@
+.moon-orb-holder {
+  width: 124px;
+  height: 124px;
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+.moon-orb-ring {
+  position: absolute;
+  inset: 6px;
+  border: 1px dashed var(--line-strong);
+  border-radius: 50%;
+}
+.moon-orb {
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 33% 27%,
+    #f4dfff 0,
+    #bda2e5 40%,
+    #7f629f 82%
+  );
+  box-shadow:
+    0 0 27px color-mix(in srgb, var(--accent) 34%, transparent),
+    inset 0 0 9px #ead4fc;
+}
+.moon-orb.is-breathing {
+  transform: scale(var(--breath-scale));
+  transition: transform 115ms linear;
+}
+@media (prefers-reduced-motion: reduce) {
+  .moon-orb.is-breathing {
+    transform: none;
+    transition: none;
+  }
+}
+[data-motion="reduced"] .moon-orb.is-breathing {
+  transform: none;
+  transition: none;
+}

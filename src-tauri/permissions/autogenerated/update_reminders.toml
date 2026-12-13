@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-update-reminders"
+description = "Enables the update_reminders command without any pre-configured scope."
+commands.allow = ["update_reminders"]
+
+[[permission]]
+identifier = "deny-update-reminders"
+description = "Denies the update_reminders command without any pre-configured scope."
+commands.deny = ["update_reminders"]

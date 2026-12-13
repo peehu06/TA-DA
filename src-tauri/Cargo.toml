@@ -1,0 +1,78 @@
+[package]
+name = "ta-da"
+version = "1.0.0-rc.1"
+description = "Your little universe of growth"
+authors = ["peehu06"]
+license = "MIT"
+edition = "2024"
+default-run = "ta-da"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[lib]
+# The `_lib` suffix may seem redundant but it is necessary
+# to make the lib name unique and wouldn't conflict with the bin name.
+# This seems to be only an issue on Windows, see https://github.com/rust-lang/cargo/issues/8519
+name = "ta_da_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[features]
+default = ["desktop"]
+desktop = ["dep:tauri", "dep:tauri-build", "dep:tauri-plugin-autostart", "dep:tauri-plugin-single-instance", "dep:rfd", "dep:windows", "connected-workspace"]
+connected-workspace = ["dep:reqwest", "dep:tokio"]
+sync-server = ["dep:axum", "dep:tokio", "dep:tower-http", "dep:subtle", "dep:reqwest", "dep:futures-util", "dep:bytes"]
+
+[[bin]]
+name = "ta-da"
+path = "src/main.rs"
+required-features = ["desktop"]
+
+[[bin]]
+name = "ta-da-sync"
+path = "src/sync_main.rs"
+required-features = ["sync-server"]
+
+[build-dependencies]
+tauri-build = { version = "2", optional = true , features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon", "image-png"], optional = true }
+serde = { version = "1", features = ["derive"] }
+rusqlite = { version = "0.43.0", features = ["bundled-sqlcipher-vendored-openssl", "serialize"] }
+uuid = { version = "1.29.3", features = ["v4"] }
+chrono = "0.4.45"
+tauri-plugin-autostart = { version = "2.7.0", optional = true }
+tauri-plugin-single-instance = { version = "2.5.5", optional = true }
+serde_json = "1.0.154"
+base64 = "0.23.1"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp"] }
+url = "2"
+axum = { version = "0.8", optional = true }
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "net", "sync"], optional = true }
+tower-http = { version = "0.6", features = ["fs"], optional = true }
+subtle = { version = "2.6", optional = true }
+reqwest = { version = "0.13", optional = true, features = ["json", "rustls", "stream"] }
+futures-util = { version = "0.3", optional = true }
+bytes = { version = "1", optional = true }
+sha2 = "0.11"
+tempfile = "3.27"
+aes-gcm = { version = "0.10", features = ["zeroize"] }
+argon2 = { version = "0.5", features = ["zeroize"] }
+getrandom = "0.4"
+zeroize = { version = "1.8", features = ["serde"] }
+
+
+# Read the optimization guideline for more details: https://tauri.app/concept/size/#cargo-configuration
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = 3
+panic = "abort"
+strip = true
+
+[target."cfg(windows)".dependencies]
+rfd = { version = "0.17.2", optional = true }
+windows = { version = "0.62.2", features = ["Data_Xml_Dom", "Foundation", "UI_Notifications", "System", "Win32_Security_Cryptography", "Win32_System_WinRT", "Win32_System_StationsAndDesktops", "Win32_System_SystemInformation", "Win32_System_Threading", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_WindowsAndMessaging"], optional = true }
+
+[target."cfg(windows)".dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }

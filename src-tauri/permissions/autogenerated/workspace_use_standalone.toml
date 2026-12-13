@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-workspace-use-standalone"
+description = "Enables the workspace_use_standalone command without any pre-configured scope."
+commands.allow = ["workspace_use_standalone"]
+
+[[permission]]
+identifier = "deny-workspace-use-standalone"
+description = "Denies the workspace_use_standalone command without any pre-configured scope."
+commands.deny = ["workspace_use_standalone"]

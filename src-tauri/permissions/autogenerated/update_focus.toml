@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-update-focus"
+description = "Enables the update_focus command without any pre-configured scope."
+commands.allow = ["update_focus"]
+
+[[permission]]
+identifier = "deny-update-focus"
+description = "Denies the update_focus command without any pre-configured scope."
+commands.deny = ["update_focus"]

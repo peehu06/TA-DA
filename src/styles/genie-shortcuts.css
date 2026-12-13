@@ -1,0 +1,91 @@
+.genie-shortcuts {
+  position: relative;
+  z-index: 2;
+  flex: 0 0 auto;
+}
+
+.genie-shortcut-row {
+  display: flex;
+  justify-content: flex-end;
+  min-width: 0;
+  margin-block: 8px 12px;
+}
+
+.genie-shortcut-row:empty {
+  display: none;
+}
+
+.genie-shortcuts-trigger {
+  min-height: 44px;
+  list-style: none;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.genie-shortcuts-trigger::-webkit-details-marker {
+  display: none;
+}
+
+.genie-shortcuts-popover {
+  position: absolute;
+  z-index: 30;
+  inset-block-start: calc(100% + 7px);
+  inset-inline-end: 0;
+  width: min(20rem, calc(100vw - 2rem));
+  max-height: min(70vh, 30rem);
+  overflow: auto;
+  padding: 13px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-card, 14px);
+  background: var(--surface-raised, var(--surface));
+  color: var(--ink);
+  box-shadow: var(--shadow-popover, 0 14px 36px rgb(30 20 50 / 20%));
+}
+
+.genie-shortcuts-popover > p {
+  margin: 0 0 9px;
+  color: var(--muted);
+  font-size: 0.84rem;
+  line-height: 1.45;
+}
+
+.genie-shortcuts-list {
+  display: grid;
+  gap: 4px;
+}
+
+.genie-shortcut-option {
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+
+.genie-shortcut-option:hover,
+.genie-shortcut-option:focus-visible {
+  background: var(--surface-soft, var(--surface));
+  outline: 2px solid var(--accent, #9a7dd1);
+  outline-offset: -2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .genie-shortcuts-popover,
+  .genie-shortcut-option {
+    scroll-behavior: auto;
+    transition: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .genie-shortcuts-popover {
+    border: 1px solid CanvasText;
+  }
+  .genie-shortcut-option:focus-visible {
+    outline-color: Highlight;
+  }
+}

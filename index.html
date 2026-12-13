@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#151322" />
+    <link rel="icon" type="image/svg+xml" href="./brand/tada-mark.svg" />
+    <title>TA-DA · Your Little Universe of Progress</title>
+    <style>
+      html,
+      body {
+        min-height: 100%;
+        margin: 0;
+        background: #151322;
+      }
+      .startup-splash {
+        min-height: 100dvh;
+        display: grid;
+        align-content: center;
+        justify-items: center;
+        gap: 0.7rem;
+        color: #faf1e6;
+        font-family: "DM Sans", system-ui, sans-serif;
+        text-align: center;
+        background:
+          radial-gradient(ellipse at 50% 40%, #342b4f 0%, #151322 62%), #151322;
+      }
+      .startup-splash img {
+        width: 4rem;
+        height: 4rem;
+      }
+      .startup-splash strong {
+        font-family: Fraunces, Georgia, serif;
+        font-size: 2rem;
+        letter-spacing: -0.06em;
+      }
+      .startup-splash p {
+        margin: 0;
+        color: #cbbbd6;
+        font-size: 0.92rem;
+      }
+      .startup-sparkles {
+        color: #f6d293;
+        letter-spacing: 0.8rem;
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        .startup-sparkles {
+          animation: startup-twinkle 2.8s ease-in-out infinite alternate;
+        }
+        @keyframes startup-twinkle {
+          to {
+            opacity: 0.48;
+          }
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .startup-sparkles {
+          opacity: 0.72;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <main class="startup-splash" role="status" aria-live="polite">
+        <img src="./brand/tada-mark.svg" alt="" width="64" height="64" />
+        <strong>TA–DA</strong>
+        <span class="startup-sparkles" aria-hidden="true">✦ · ✧</span>
+        <p>Starting your little universe…</p>
+      </main>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      document.addEventListener("contextmenu", function (e) {
+        e.preventDefault();
+      });
+    </script>
+  </body>
+</html>

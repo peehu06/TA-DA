@@ -1,0 +1,699 @@
+.starmind-page {
+  display: grid;
+  gap: clamp(18px, 3vw, 30px);
+  max-width: 1480px;
+}
+
+.starmind-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.starmind-heading > div > p:last-child {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 1.02rem;
+}
+
+.starmind-heading .eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 8px;
+  color: var(--accent);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.045em;
+  text-transform: uppercase;
+}
+
+.starmind-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(250px, 310px);
+  align-items: start;
+  gap: 18px;
+}
+
+.starmind-chat,
+.starmind-context {
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--surface) 94%, var(--accent));
+  box-shadow: var(--shadow-surface);
+}
+
+.starmind-chat {
+  display: flex;
+  min-height: min(70vh, 760px);
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.starmind-messages {
+  display: flex;
+  flex: 1;
+  min-height: 390px;
+  max-height: min(62vh, 690px);
+  flex-direction: column;
+  gap: 18px;
+  overflow-y: auto;
+  padding: clamp(18px, 4vw, 34px);
+  scroll-behavior: smooth;
+}
+
+.starmind-welcome {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  flex: 1;
+  min-height: 340px;
+  gap: 12px;
+  text-align: center;
+}
+
+.starmind-orb {
+  display: grid;
+  width: 64px;
+  height: 64px;
+  place-items: center;
+  margin-bottom: 5px;
+  border: 1px solid var(--hero-line);
+  border-radius: 50%;
+  background: var(--hero-bg);
+  color: var(--starlight);
+  box-shadow: 0 0 35px color-mix(in srgb, var(--accent) 27%, transparent);
+}
+
+.starmind-orb .genie-mascot {
+  width: 57px;
+  height: 57px;
+}
+
+.starmind-welcome > p {
+  color: var(--muted);
+}
+
+.starmind-quick-actions {
+  display: grid;
+  width: min(100%, 650px);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 9px;
+  margin-top: 14px;
+}
+
+.starmind-quick-actions button {
+  min-height: 48px;
+  white-space: normal;
+  line-height: 1.3;
+}
+
+.starmind-message {
+  width: min(100%, 780px);
+  padding: 14px 17px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface-raised);
+  overflow-wrap: anywhere;
+}
+
+.starmind-message.user {
+  align-self: flex-end;
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--line));
+  background: color-mix(in srgb, var(--accent) 11%, var(--surface));
+}
+
+.starmind-message-label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--muted);
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+.starmind-message-head {
+  display: flex;
+  min-height: 28px;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.starmind-message-head .starmind-message-label {
+  margin: 0;
+}
+
+.starmind-copy,
+.starmind-remove-context,
+.starmind-context-toggle {
+  display: inline-flex;
+  min-height: 36px;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 5px 9px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: var(--surface);
+  color: var(--body);
+  font: inherit;
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+
+.starmind-copy {
+  min-height: 32px;
+  margin-left: auto;
+}
+
+.starmind-copy:hover,
+.starmind-remove-context:hover,
+.starmind-context-toggle:hover {
+  border-color: var(--line-strong);
+  background: var(--surface-hover);
+}
+
+.starmind-incomplete-label {
+  color: var(--muted);
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.starmind-message.incomplete {
+  border-style: dashed;
+  border-color: var(--line-strong);
+}
+
+.starmind-user-copy {
+  white-space: pre-wrap;
+}
+
+.starmind-markdown {
+  display: grid;
+  gap: 10px;
+}
+
+.starmind-markdown h3,
+.starmind-markdown h4,
+.starmind-markdown h5 {
+  color: var(--text);
+  font-family: var(--font-display);
+}
+
+.starmind-markdown ul,
+.starmind-markdown ol {
+  display: grid;
+  gap: 5px;
+  padding-left: 1.4rem;
+}
+
+.starmind-markdown li::marker {
+  color: var(--accent);
+}
+
+.starmind-markdown code {
+  padding: 1px 5px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--surface);
+  color: var(--text);
+  font-family: ui-monospace, monospace;
+  font-size: 0.92em;
+}
+
+.starmind-thinking {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--muted);
+}
+
+.starmind-cancel {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-control);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.starmind-spinner {
+  animation: starmind-spin 1s linear infinite;
+}
+
+@keyframes starmind-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.starmind-error {
+  display: grid;
+  justify-items: start;
+  gap: 8px;
+  padding: 10px 13px;
+  border: 1px solid color-mix(in srgb, var(--danger) 45%, var(--line));
+  border-radius: 11px;
+  background: color-mix(in srgb, var(--danger) 9%, var(--surface));
+  color: var(--danger);
+}
+
+.starmind-error p {
+  margin: 0;
+}
+
+.starmind-unavailable {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: color-mix(in srgb, var(--surface) 92%, var(--accent));
+  color: var(--body);
+  font-size: 0.88rem;
+}
+
+.starmind-unavailable p {
+  margin: 0;
+}
+
+.starmind-unavailable a {
+  flex: 0 0 auto;
+  color: var(--accent);
+  font-weight: 700;
+  text-underline-offset: 3px;
+}
+
+.starmind-ready {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0;
+  color: var(--green);
+  font-size: 0.83rem;
+}
+
+.starmind-latest {
+  position: sticky;
+  bottom: 8px;
+  align-self: center;
+  min-height: 42px;
+  padding: 7px 13px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--surface-raised);
+  color: var(--text);
+  box-shadow: var(--shadow-surface);
+  font: inherit;
+  cursor: pointer;
+}
+
+.starmind-inline-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding: 0 24px 12px;
+}
+
+.starmind-chip {
+  min-height: 34px;
+  padding: 5px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface-raised);
+  color: var(--body);
+  font: inherit;
+  font-size: 0.82rem;
+}
+
+.starmind-chip:hover:not(:disabled) {
+  border-color: var(--line-strong);
+  background: var(--surface-hover);
+}
+
+.starmind-composer {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 42px;
+  gap: 9px;
+  margin: 0 18px 10px;
+  padding: 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: 15px;
+  background: var(--surface);
+}
+
+.starmind-composer textarea {
+  min-width: 0;
+  resize: vertical;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+}
+
+.starmind-composer textarea::placeholder {
+  color: var(--muted);
+  opacity: 0.85;
+}
+
+.starmind-send {
+  align-self: end;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border-radius: 12px;
+}
+
+.starmind-composer > small {
+  grid-column: 1 / -1;
+  padding-left: 3px;
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.starmind-powered {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  padding: 3px 12px 13px;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.starmind-provider-note {
+  margin: 0 18px 8px;
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+
+.starmind-share-review {
+  display: grid;
+  gap: 9px;
+  margin: 0 16px 12px;
+  padding: 14px;
+  border: 1px solid color-mix(in srgb, var(--accent) 44%, var(--line));
+  border-radius: var(--radius-card);
+  background: color-mix(in srgb, var(--accent-soft) 38%, var(--surface));
+}
+
+.starmind-share-review h2,
+.starmind-share-review p {
+  margin: 0;
+}
+
+.starmind-share-review h2 {
+  font-size: 1rem;
+}
+
+.starmind-share-review p,
+.starmind-share-review li {
+  overflow-wrap: anywhere;
+  color: var(--text);
+  font-size: 0.87rem;
+  line-height: 1.5;
+}
+
+.starmind-share-review ul {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding-left: 20px;
+}
+
+.starmind-share-review li {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 9px;
+}
+
+.starmind-share-review li > span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.starmind-remove-context {
+  min-height: 34px;
+  flex: 0 0 auto;
+}
+
+.starmind-share-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.starmind-powered strong {
+  color: var(--text);
+}
+
+.starmind-context {
+  display: grid;
+  gap: 16px;
+  padding: 18px;
+}
+
+.starmind-context[hidden] {
+  display: none;
+}
+
+.starmind-page-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 7px;
+}
+
+.starmind-context-toggle {
+  min-height: 42px;
+  padding: 7px 10px;
+  font-size: 0.84rem;
+}
+
+.starmind-context-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: var(--accent);
+}
+
+.starmind-context-heading h2 {
+  color: var(--text);
+  font-size: 1.18rem;
+}
+
+.starmind-context-heading p {
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: 0.87rem;
+}
+
+.starmind-privacy-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  color: var(--green);
+  font-size: 0.84rem;
+}
+
+.starmind-context fieldset {
+  display: grid;
+  min-width: 0;
+  gap: 9px;
+  padding: 0;
+  border: 0;
+}
+
+.starmind-context legend {
+  margin-bottom: 3px;
+  color: var(--text);
+  font-weight: 700;
+}
+
+.starmind-select-label {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.starmind-context select {
+  width: 100%;
+  min-height: 40px;
+  padding: 7px 9px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-control);
+  background: var(--surface-raised);
+  color: var(--text);
+  font: inherit;
+}
+
+.starmind-check-list {
+  display: grid;
+  max-height: 220px;
+  gap: 3px;
+  overflow-y: auto;
+}
+
+.starmind-check-list label {
+  display: flex;
+  min-height: 44px;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 7px 6px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.starmind-check-list label:hover {
+  background: var(--surface-hover);
+}
+
+.starmind-check-list input {
+  flex: 0 0 auto;
+  width: 17px;
+  height: 17px;
+  margin: 2px 0 0;
+  accent-color: var(--accent);
+}
+
+.starmind-check-list span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.starmind-check-list small {
+  display: block;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.starmind-private-note {
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+@media (max-width: 900px) {
+  .starmind-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .starmind-context {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .starmind-context-heading,
+  .starmind-privacy-note,
+  .starmind-private-note {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 520px) {
+  .starmind-heading {
+    align-items: flex-start;
+  }
+  .starmind-heading > button {
+    min-width: 42px;
+    gap: 0;
+    padding: 9px;
+    font-size: 0;
+  }
+  .starmind-heading > button svg {
+    width: 17px;
+    height: 17px;
+  }
+  .starmind-page-actions {
+    gap: 5px;
+  }
+  .starmind-clear span {
+    display: none;
+  }
+  .starmind-clear {
+    min-width: 42px;
+    min-height: 42px;
+    padding: 8px;
+  }
+  .starmind-context-toggle {
+    min-width: 42px;
+    min-height: 42px;
+    padding: 8px;
+    font-size: 0;
+  }
+  .starmind-context-toggle svg {
+    width: 17px;
+    height: 17px;
+  }
+  .starmind-messages {
+    min-height: 360px;
+    max-height: 58vh;
+    padding: 16px 13px;
+  }
+  .starmind-quick-actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .starmind-inline-actions {
+    padding: 0 13px 10px;
+  }
+  .starmind-composer {
+    margin: 0 10px 9px;
+  }
+  .starmind-provider-note {
+    margin: 0 10px 8px;
+  }
+  .starmind-share-review {
+    margin-right: 10px;
+    margin-left: 10px;
+  }
+  .starmind-context {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .starmind-context > * {
+    grid-column: 1;
+  }
+  .starmind-unavailable {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .starmind-spinner {
+    animation: none;
+  }
+  .starmind-messages {
+    scroll-behavior: auto;
+  }
+}
+
+.starmind-code {
+  max-width: 100%;
+  margin: 0;
+  padding: 12px 14px;
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.86rem;
+  line-height: 1.5;
+  white-space: pre;
+}
+
+.starmind-code code {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-family: ui-monospace, Consolas, monospace;
+}

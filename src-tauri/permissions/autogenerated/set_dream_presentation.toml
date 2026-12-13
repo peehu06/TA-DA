@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-set-dream-presentation"
+description = "Enables the set_dream_presentation command without any pre-configured scope."
+commands.allow = ["set_dream_presentation"]
+
+[[permission]]
+identifier = "deny-set-dream-presentation"
+description = "Denies the set_dream_presentation command without any pre-configured scope."
+commands.deny = ["set_dream_presentation"]

@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-preference-image"
+description = "Enables the preference_image command without any pre-configured scope."
+commands.allow = ["preference_image"]
+
+[[permission]]
+identifier = "deny-preference-image"
+description = "Denies the preference_image command without any pre-configured scope."
+commands.deny = ["preference_image"]

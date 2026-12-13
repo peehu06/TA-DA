@@ -1,0 +1,184 @@
+.little-star-mascot {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  color: var(--starlight);
+  line-height: 0;
+}
+.little-star-mascot svg {
+  display: block;
+  overflow: visible;
+  filter: drop-shadow(
+    0 4px 8px color-mix(in srgb, var(--starlight) 24%, transparent)
+  );
+}
+.dashboard-mascot {
+  gap: 0.55rem;
+  margin-top: 0.65rem;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+.dashboard-mascot-star svg {
+  width: 42px;
+  height: 42px;
+}
+:root:not([data-motion="reduced"]):not([data-effects="off"])
+  .dashboard-mascot-star[data-state="welcoming"]
+  svg,
+:root:not([data-motion="reduced"]):not([data-effects="off"])
+  .dashboard-mascot-star[data-state="celebrating"]
+  svg {
+  animation: little-star-float 5s steps(48, end) infinite alternate;
+}
+@keyframes little-star-float {
+  to {
+    translate: 0 -3px;
+  }
+}
+.welcome-guide {
+  display: grid;
+  gap: 1rem;
+  max-height: min(66vh, 38rem);
+  overflow: auto;
+  padding: 0.25rem 0.15rem;
+}
+.welcome-guide-intro {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: calc(var(--radius) - 5px);
+  background: color-mix(in srgb, var(--accent) 8%, var(--surface));
+}
+.welcome-guide-intro p {
+  color: var(--body);
+}
+.welcome-step-count {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+.welcome-theme-grid,
+.welcome-effect-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+.welcome-choice {
+  display: grid;
+  justify-items: start;
+  gap: 0.45rem;
+  min-height: 5rem;
+  padding: 0.8rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-control);
+  color: var(--text);
+  background: var(--surface);
+  text-align: start;
+  transition:
+    background var(--ease),
+    border-color var(--ease),
+    translate var(--ease);
+}
+.welcome-choice[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, var(--surface));
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 18%, transparent);
+}
+@media (hover: hover) {
+  .welcome-choice:hover {
+    translate: 0 -1px;
+  }
+}
+.welcome-theme-chip {
+  width: 2.5rem;
+  height: 0.85rem;
+  border-radius: 99px;
+  background: linear-gradient(
+    90deg,
+    var(--accent),
+    var(--starlight),
+    var(--green)
+  );
+}
+.welcome-guide-reminders {
+  display: grid;
+  gap: 0.55rem;
+  padding: 0.8rem;
+  border-radius: var(--radius-control);
+  background: var(--surface-raised);
+}
+.welcome-guide-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  border-top: 1px solid var(--line);
+  padding-top: 0.75rem;
+}
+.welcome-guide-actions > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.welcome-guide-error {
+  color: var(--danger);
+}
+.studio-mascot-preference {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: color-mix(in srgb, var(--accent) 6%, var(--surface));
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  :root:not([data-motion="reduced"]):not([data-no-hover]):not(
+      [data-effects="off"]
+    )
+    :is(.stat-card, .universe-action):hover {
+    box-shadow:
+      0 3px 5px color-mix(in srgb, var(--text) 4%, transparent),
+      0 12px 28px color-mix(in srgb, var(--accent) 10%, transparent);
+  }
+  :root:not([data-motion="reduced"]):not([data-no-hover]):not(
+      [data-effects="off"]
+    )
+    .universe-action:hover {
+    translate: 0 -1px;
+  }
+  :root:not([data-motion="reduced"]) .button:not(:disabled):hover {
+    box-shadow: 0 4px 12px color-mix(in srgb, var(--accent) 12%, transparent);
+  }
+}
+@media (max-width: 560px) {
+  .welcome-theme-grid,
+  .welcome-effect-grid {
+    grid-template-columns: 1fr;
+  }
+  .welcome-guide-actions {
+    align-items: stretch;
+  }
+  .welcome-guide-actions > div {
+    justify-content: flex-end;
+  }
+}
+@media (prefers-reduced-motion: reduce), (forced-colors: active) {
+  .little-star-mascot svg,
+  .welcome-choice,
+  .universe-action,
+  .stat-card,
+  .button {
+    animation: none !important;
+    transition: none !important;
+    translate: none;
+  }
+  .welcome-choice[aria-pressed="true"] {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+}

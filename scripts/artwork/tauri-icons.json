@@ -1,0 +1,8 @@
+{
+  "default": "../../src/assets/branding/tada-app-icon.svg",
+  "bg_color": "#29213d",
+  "android_bg": "../../src/assets/branding/tada-app-icon.svg",
+  "android_fg": "../../src/assets/branding/tada-small.svg",
+  "android_fg_scale": 78,
+  "android_monochrome": "../../src/assets/branding/tada-monochrome.svg"
+}

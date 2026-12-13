@@ -1,0 +1,94 @@
+/* Stage 8E mobile refinements for the planner, personal insights, and local activity view. */
+@media (max-width: 760px), (pointer: coarse) {
+  .planner-page,
+  .journey-page,
+  .activity-hero,
+  .activity-availability {
+    min-width: 0;
+  }
+
+  .planner-page .planner-tabs,
+  .journey-page .journey-tabs,
+  .activity-tabs {
+    max-width: 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    padding: 2px 2px 8px;
+    scroll-snap-type: inline proximity;
+    scrollbar-width: thin;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .planner-page .planner-tabs > .button,
+  .journey-page .journey-tabs > .button,
+  .activity-tabs > .button {
+    flex: 0 0 auto;
+    min-height: 44px;
+    scroll-snap-align: start;
+  }
+
+  .planner-page button,
+  .journey-page button,
+  .planner-page .planner-actions > button,
+  .journey-page .journey-actions > .button,
+  .page:has(.activity-hero) button,
+  .page:has(.activity-hero) .button,
+  .activity-actions > .button {
+    min-height: 44px;
+  }
+
+  .planner-page .icon-button,
+  .journey-page .icon-button {
+    min-width: 44px;
+  }
+
+  .planner-page
+    :is(input:not([type="checkbox"]):not([type="radio"]), select, textarea),
+  .journey-page
+    :is(input:not([type="checkbox"]):not([type="radio"]), select, textarea),
+  .page:has(.activity-hero)
+    :is(input:not([type="checkbox"]):not([type="radio"]), select, textarea) {
+    box-sizing: border-box;
+    max-width: 100%;
+    min-width: 0;
+    min-height: 44px;
+  }
+
+  .journey-page .journey-calendar {
+    min-width: 0;
+  }
+
+  .activity-availability {
+    overflow-wrap: anywhere;
+  }
+
+  .activity-fields > label,
+  .activity-application-row > label {
+    min-width: 0;
+  }
+
+  .activity-application-summary {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 380px) {
+  .activity-fields > label,
+  .activity-application-row > label {
+    flex-basis: 100%;
+  }
+
+  .activity-availability .activity-actions > .button {
+    flex: 1 1 100%;
+  }
+}
+
+@media (forced-colors: active) {
+  .planner-page .planner-tabs,
+  .journey-page .journey-tabs,
+  .activity-tabs {
+    scrollbar-color: CanvasText Canvas;
+  }
+}

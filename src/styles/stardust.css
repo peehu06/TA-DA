@@ -1,0 +1,59 @@
+.stardust-canvas {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.stardust-global {
+  position: fixed;
+  z-index: 30;
+}
+
+.stardust-preview {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 0.55rem;
+  min-height: 8rem;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  text-align: center;
+  background: radial-gradient(
+    ellipse at 50% 28%,
+    color-mix(in srgb, var(--accent) 16%, var(--surface)),
+    var(--surface)
+  );
+}
+
+.stardust-preview p {
+  margin: 0;
+}
+
+.stardust-local {
+  position: absolute;
+  z-index: 1;
+}
+
+:root:has([data-stardust-quiet]) .stardust-global {
+  visibility: hidden;
+}
+
+@media (prefers-reduced-motion: reduce),
+  (forced-colors: active),
+  (prefers-contrast: more),
+  (any-pointer: coarse) and (not (any-pointer: fine)) {
+  .stardust-canvas {
+    visibility: hidden;
+  }
+}
+
+@media print {
+  .stardust-canvas {
+    display: none;
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "tada-stage11e2-synthetic-client",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --config vite.config.ts",
+    "build": "vite build --config vite.config.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run --config vitest.config.ts --pool=threads --maxWorkers=1"
+  }
+}

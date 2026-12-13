@@ -1,0 +1,272 @@
+.genie-launcher {
+  position: fixed;
+  z-index: 15;
+  right: max(22px, env(safe-area-inset-right));
+  bottom: max(22px, env(safe-area-inset-bottom));
+  display: inline-flex;
+  min-height: 54px;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 16px 7px 9px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--surface-raised) 94%, var(--accent));
+  color: var(--text);
+  box-shadow: var(--shadow-surface);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    border-color 140ms ease,
+    box-shadow 140ms ease,
+    transform 140ms ease;
+}
+
+.genie-launcher:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  box-shadow: 0 10px 28px color-mix(in srgb, var(--accent) 23%, transparent);
+}
+
+.genie-launcher:focus-visible,
+.genie-dialog .icon-button:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.genie-mascot {
+  display: block;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 auto;
+  overflow: visible;
+}
+
+.genie-mascot-star {
+  fill: var(--accent-soft);
+  stroke: var(--accent);
+  stroke-linejoin: round;
+  stroke-width: 1.7;
+}
+
+.genie-mascot-eye {
+  fill: var(--text);
+}
+
+.genie-mascot-smile,
+.genie-mascot-glint {
+  fill: none;
+  stroke: var(--text);
+  stroke-linecap: round;
+  stroke-width: 1.8;
+}
+
+.genie-mascot-glint {
+  stroke: var(--accent);
+  stroke-width: 1.5;
+}
+
+.genie-dialog {
+  position: fixed;
+  inset: auto max(22px, env(safe-area-inset-right))
+    max(22px, env(safe-area-inset-bottom)) auto;
+  display: flex;
+  width: min(540px, calc(100vw - 36px));
+  height: min(820px, 86dvh);
+  max-width: none;
+  max-height: none;
+  flex-direction: column;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--line-strong);
+  border-radius: 22px;
+  background: var(--page-bg);
+  color: var(--text);
+  box-shadow: 0 24px 80px rgb(17 12 30 / 35%);
+}
+
+.genie-dialog::backdrop {
+  background: rgb(20 16 31 / 22%);
+  backdrop-filter: blur(2px);
+}
+
+.genie-dialog-bar {
+  display: flex;
+  min-height: 58px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 7px 14px;
+  border-bottom: 1px solid var(--line);
+  background: color-mix(in srgb, var(--surface) 92%, var(--accent));
+}
+
+.genie-dialog-brand,
+.genie-dialog-actions {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.genie-dialog-brand {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.genie-dialog-brand .genie-mascot {
+  width: 36px;
+  height: 36px;
+}
+
+.genie-dialog .icon-button {
+  width: 42px;
+  height: 42px;
+  color: var(--text);
+}
+
+.genie-dialog .starmind-panel-page {
+  width: 100%;
+  display: grid;
+  grid-template-rows: auto auto minmax(0, 1fr) auto;
+  align-content: stretch;
+  min-height: 0;
+  max-width: none;
+  flex: 1;
+  gap: 10px;
+  padding: 14px;
+  overflow: hidden;
+}
+
+.genie-dialog .starmind-panel-heading {
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 8px;
+}
+
+.genie-dialog .starmind-panel-heading > div > .eyebrow {
+  margin-bottom: 2px;
+  font-size: 0.68rem;
+}
+
+.genie-dialog .starmind-panel-heading h1 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.genie-dialog .starmind-panel-heading > div > p:last-child {
+  margin-top: 3px;
+  font-size: 0.83rem;
+}
+
+.genie-dialog .starmind-panel-heading > .starmind-page-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.genie-dialog .starmind-layout {
+  min-height: 0;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+  overflow: hidden;
+}
+
+.genie-dialog .starmind-chat {
+  min-height: 0;
+  flex: 1;
+}
+
+.genie-dialog .starmind-messages {
+  min-height: 0;
+  max-height: none;
+  gap: 12px;
+  padding: 14px;
+}
+
+.genie-dialog .starmind-panel-page .starmind-quick-actions {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+  margin-top: 5px;
+}
+
+.genie-dialog .starmind-panel-page .starmind-context {
+  max-height: min(33dvh, 280px);
+  overflow-y: auto;
+}
+
+.genie-panel-loading {
+  display: grid;
+  min-height: 240px;
+  place-items: center;
+  padding: 24px;
+}
+
+@media (max-width: 700px) {
+  .genie-launcher {
+    right: max(14px, env(safe-area-inset-right));
+    bottom: calc(78px + env(safe-area-inset-bottom));
+  }
+
+  .genie-dialog {
+    inset: 0;
+    width: 100vw;
+    width: 100dvw;
+    height: 100vh;
+    height: 100dvh;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+  }
+
+  .genie-dialog-bar {
+    padding-top: max(7px, env(safe-area-inset-top));
+    padding-right: max(12px, env(safe-area-inset-right));
+    padding-left: max(12px, env(safe-area-inset-left));
+  }
+
+  .genie-dialog .starmind-panel-page {
+    padding-right: max(10px, env(safe-area-inset-right));
+    padding-bottom: max(12px, env(safe-area-inset-bottom));
+    padding-left: max(10px, env(safe-area-inset-left));
+  }
+}
+
+@media (max-width: 410px) {
+  .genie-launcher {
+    min-height: 50px;
+    padding-right: 12px;
+    font-size: 0.9rem;
+  }
+
+  .genie-launcher .genie-mascot {
+    width: 34px;
+    height: 34px;
+  }
+
+  .genie-dialog .starmind-panel-heading > div > p:last-child {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .genie-launcher {
+    transition: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .genie-launcher,
+  .genie-dialog {
+    border: 1px solid CanvasText;
+  }
+
+  .genie-launcher:focus-visible,
+  .genie-dialog .icon-button:focus-visible {
+    outline: 2px solid Highlight;
+  }
+}

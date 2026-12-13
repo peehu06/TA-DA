@@ -1,0 +1,84 @@
+.workspace-status-notice {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin: 0.75rem clamp(0.75rem, 2vw, 1.5rem) 0;
+  padding: 0.8rem 1rem;
+  border: 1px solid color-mix(in srgb, var(--accent, #b99aff) 34%, transparent);
+  border-radius: 1rem;
+  background: var(--surface, rgb(37 31 58 / 96%));
+  color: var(--text, #f7f1ff);
+  box-shadow: 0 10px 28px rgb(15 11 34 / 14%);
+}
+
+.workspace-status-notice > svg {
+  flex: 0 0 auto;
+  color: var(--accent, #b99aff);
+}
+
+.workspace-status-notice > div {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.workspace-status-notice p {
+  margin: 0.2rem 0 0;
+  color: var(--muted, #c2b9d2);
+  line-height: 1.45;
+}
+
+.workspace-status-notice .button {
+  flex: 0 0 auto;
+  min-height: 2.75rem;
+}
+
+.portable-app-settings {
+  min-width: 0;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line, rgb(255 255 255 / 12%));
+}
+
+.portable-app-settings h3,
+.portable-update strong {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0;
+}
+
+.portable-update {
+  min-width: 0;
+  padding: 1rem;
+}
+
+.portable-update p {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  .workspace-status-notice {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    margin-inline: 0.65rem;
+    padding: 0.75rem;
+  }
+
+  .workspace-status-notice > div {
+    flex-basis: calc(100% - 2.5rem);
+  }
+
+  .workspace-status-notice > .button {
+    margin-left: 2rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .workspace-status-notice,
+  .portable-update {
+    scroll-behavior: auto;
+    animation: none;
+    transition: none;
+  }
+}

@@ -1,0 +1,4500 @@
+{
+  "format": "Cargo metadata-derived dependency inventory; not SPDX or CycloneDX",
+  "generatedBy": "cargo metadata",
+  "query": {
+    "lockfile": "src-tauri/Cargo.lock",
+    "target": "x86_64-pc-windows-msvc",
+    "allFeatures": true,
+    "includesCargoResolvedBuildAndDevelopmentEdges": true,
+    "offline": true
+  },
+  "summary": {
+    "resolvedPackagesIncludingProject": 359,
+    "thirdPartyPackages": 358,
+    "packagesWithDeclaredLicenseExpression": 358,
+    "packagesMissingDeclaredLicenseExpression": [],
+    "licenseExpressions": {
+      "0BSD OR MIT OR Apache-2.0": 1,
+      "MIT OR Apache-2.0": 167,
+      "Apache-2.0 OR MIT": 36,
+      "Unlicense OR MIT": 13,
+      "BSD-3-Clause": 3,
+      "MIT": 70,
+      "ISC AND (Apache-2.0 OR ISC)": 1,
+      "ISC AND (Apache-2.0 OR ISC) AND Apache-2.0 AND MIT AND BSD-3-Clause AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR ISC OR MIT-0)": 1,
+      "BSD-3-Clause AND MIT": 1,
+      "BSD-3-Clause/MIT": 1,
+      "MIT/Apache-2.0": 11,
+      "Zlib OR Apache-2.0 OR MIT": 2,
+      "MPL-2.0": 5,
+      "Apache-2.0 AND MIT": 1,
+      "CC0-1.0 OR MIT-0 OR Apache-2.0": 1,
+      "(Apache-2.0 OR MIT) AND BSD-3-Clause": 1,
+      "Apache-2.0 / MIT": 1,
+      "Zlib": 2,
+      "Apache-2.0 OR ISC OR MIT": 2,
+      "Unicode-3.0": 18,
+      "MIT OR Apache-2.0 OR Zlib": 5,
+      "MIT AND BSD-3-Clause": 1,
+      "MIT OR Zlib OR Apache-2.0": 2,
+      "BSD-3-Clause OR Apache-2.0": 2,
+      "Apache-2.0 AND ISC": 1,
+      "ISC": 2,
+      "Apache-2.0 OR BSL-1.0": 1,
+      "Unlicense/MIT": 2,
+      "MIT AND BSD-3-Clause AND blessing AND WTFPL": 1,
+      "Apache-2.0": 2,
+      "(MIT OR Apache-2.0) AND Unicode-3.0": 1
+    }
+  },
+  "directDependencies": [
+    {
+      "name": "aes-gcm",
+      "version": "0.10.3",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "categories": [
+        "application-runtime"
+      ],
+      "optional": false,
+      "targetRestrictions": []
+    },
+    {
+      "name": "argon2",
+      "version": "0.5.3",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "categories": [
+        "application-runtime"
+      ],
+      "optional": false,
+      "targetRestrictions": []
+    },
+    {
+      "name": "axum",
+      "version": "0.8.9",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "categories": [
+        "application-runtime"
+      ],
+      "optional": true,
+      "targetRestrictions": []
+    },
+    {
+      "name": "base64",
+      "version": "0.23.1",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "categories": [
+        "application-runtime",
+        "build-time"
+      ],
+      "optional": false,
+      "targetRestrictions": []
+    },
+    {
+      "name": "bytes",
+      "version": "1.12.2",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "categories": [
+        "application-runtime",
+        "build-time",
+        "development-test"
+      ],
+      "optional": true,
+      "targetRestrictions": []
+    },
+    {
+      "name": "chrono",
+      "version": "0.4.45",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "categories": [
+        "application-runtime",
+        "build-time"
+      ],
+      "optional": false,
+      "targetRestrictions": []
+    },
+    {
+      "name": "futures-util",
+      "version": "0.3.34",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "categories": [
+        "application-runtime"
+      ],
+      "optional": true,
+      "targetRestrictions": []
+    },
+    {
+      "name": "getrandom",
+      "version": "0.4.3",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "categories": [
+        "application-runtime",
+        "build-time"
+      ],
+      "optional": false,
+      "targetRestrictions": []
+    },
+    {
+      "name": "image",
+      "version": "0.25.10",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "categories": [
+        "application-runtime"
+      ],
+      "optional": false,
+      "targetRestrictions": []
+    },
+    {
+      "name": "reqwest",
+      "version": "0.13.5",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "categories": [
+        "application-runtime"
+      ],
+      "optional": true,
+      "targetRestrictions": []
+    },
+    {
+      "name": "rfd",
+      "version": "0.17.2",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "categories": [
+        "application-runtime"
+      ],
+      "optional": true,
+      "targetRestrictions": [
+        "cfg(windows)"
+      ]
+    },
+    {
+      "name": "rusqlite",
+      "version": "0.43.0",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "categories": [
+        "application-runtime"
+      ],
+      "optional": false,
+      "targetRestrictions": []
+    },
+    {
+      "name": "serde",
+      "version": "1.0.229",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "categories": [
+        "application-runtime",
+        "build-time",
+        "development-test"
+      ],
+      "optional": false,
+      "targetRestrictions": []
+    },
+    {
+      "name": "serde_json",
+      "version": "1.0.154",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "categories": [
+        "application-runtime",
+        "build-time"
+      ],
+      "optional": false,
+      "targetRestrictions": []
+    },
+    {
+      "name": "sha2",
+      "version": "0.11.2",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "categories": [
+        "application-runtime"
+      ],
+      "optional": false,
+      "targetRestrictions": []
+    },
+    {
+      "name": "subtle",
+      "version": "2.6.1",
+      "licenseExpression": "BSD-3-Clause",
+      "sourceType": "registry",
+      "categories": [
+        "application-runtime"
+      ],
+      "optional": true,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tauri",
+      "version": "2.13.0",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "categories": [
+        "application-runtime"
+      ],
+      "optional": true,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tauri-build",
+      "version": "2.8.0",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "categories": [
+        "build-time"
+      ],
+      "optional": true,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tauri-plugin-autostart",
+      "version": "2.7.0",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "categories": [
+        "application-runtime"
+      ],
+      "optional": true,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tauri-plugin-single-instance",
+      "version": "2.5.5",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "categories": [
+        "application-runtime"
+      ],
+      "optional": true,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tempfile",
+      "version": "3.27.0",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "categories": [
+        "application-runtime"
+      ],
+      "optional": false,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tokio",
+      "version": "1.54.1",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "categories": [
+        "application-runtime",
+        "development-test"
+      ],
+      "optional": true,
+      "targetRestrictions": [
+        "cfg(windows)"
+      ]
+    },
+    {
+      "name": "tower-http",
+      "version": "0.6.11",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "categories": [
+        "application-runtime"
+      ],
+      "optional": true,
+      "targetRestrictions": []
+    },
+    {
+      "name": "url",
+      "version": "2.5.9",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "categories": [
+        "application-runtime",
+        "build-time"
+      ],
+      "optional": false,
+      "targetRestrictions": []
+    },
+    {
+      "name": "uuid",
+      "version": "1.29.3",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "categories": [
+        "application-runtime",
+        "build-time"
+      ],
+      "optional": false,
+      "targetRestrictions": []
+    },
+    {
+      "name": "windows",
+      "version": "0.62.2",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "categories": [
+        "application-runtime"
+      ],
+      "optional": true,
+      "targetRestrictions": [
+        "cfg(windows)"
+      ]
+    },
+    {
+      "name": "zeroize",
+      "version": "1.9.2",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "categories": [
+        "application-runtime"
+      ],
+      "optional": false,
+      "targetRestrictions": []
+    }
+  ],
+  "packages": [
+    {
+      "name": "adler2",
+      "version": "2.0.1",
+      "licenseExpression": "0BSD OR MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "aead",
+      "version": "0.5.2",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "aes",
+      "version": "0.8.4",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "aes-gcm",
+      "version": "0.10.3",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": false,
+      "targetRestrictions": []
+    },
+    {
+      "name": "aho-corasick",
+      "version": "1.1.5",
+      "licenseExpression": "Unlicense OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "alloc-no-stdlib",
+      "version": "3.0.0",
+      "licenseExpression": "BSD-3-Clause",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "alloc-stdlib",
+      "version": "0.3.0",
+      "licenseExpression": "BSD-3-Clause",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "anyhow",
+      "version": "1.0.105",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "argon2",
+      "version": "0.5.3",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": false,
+      "targetRestrictions": []
+    },
+    {
+      "name": "atomic-waker",
+      "version": "1.1.2",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "auto-launch",
+      "version": "0.6.0",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "autocfg",
+      "version": "1.5.1",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "aws-lc-rs",
+      "version": "1.19.0",
+      "licenseExpression": "ISC AND (Apache-2.0 OR ISC)",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "aws-lc-sys",
+      "version": "0.47.0",
+      "licenseExpression": "ISC AND (Apache-2.0 OR ISC) AND Apache-2.0 AND MIT AND BSD-3-Clause AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR ISC OR MIT-0)",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "axum",
+      "version": "0.8.9",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": true,
+      "targetRestrictions": []
+    },
+    {
+      "name": "axum-core",
+      "version": "0.5.6",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "base64",
+      "version": "0.23.1",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": false,
+      "targetRestrictions": []
+    },
+    {
+      "name": "base64ct",
+      "version": "1.8.3",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "bit-set",
+      "version": "0.11.1",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "bit-vec",
+      "version": "0.10.2",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "bitflags",
+      "version": "2.13.2",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "blake2",
+      "version": "0.10.6",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "block-buffer",
+      "version": "0.10.4",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "block-buffer",
+      "version": "0.12.1",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "brotli",
+      "version": "9.1.3",
+      "licenseExpression": "BSD-3-Clause AND MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "brotli-decompressor",
+      "version": "6.4.0",
+      "licenseExpression": "BSD-3-Clause/MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "bs58",
+      "version": "0.5.1",
+      "licenseExpression": "MIT/Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "bytemuck",
+      "version": "1.25.2",
+      "licenseExpression": "Zlib OR Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "byteorder",
+      "version": "1.5.0",
+      "licenseExpression": "Unlicense OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "byteorder-lite",
+      "version": "0.1.0",
+      "licenseExpression": "Unlicense OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "bytes",
+      "version": "1.12.2",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time",
+        "development-test"
+      ],
+      "directOptional": true,
+      "targetRestrictions": []
+    },
+    {
+      "name": "camino",
+      "version": "1.2.6",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "cargo_metadata",
+      "version": "0.23.1",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "cargo_toml",
+      "version": "1.0.1",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "cargo-platform",
+      "version": "0.3.3",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "cc",
+      "version": "1.12.0",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "cfb",
+      "version": "0.14.0",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "cfg_aliases",
+      "version": "0.2.2",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "cfg-if",
+      "version": "1.0.5",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "chacha20",
+      "version": "0.10.2",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "chrono",
+      "version": "0.4.45",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": false,
+      "targetRestrictions": []
+    },
+    {
+      "name": "cipher",
+      "version": "0.4.4",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "cmake",
+      "version": "0.1.58",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "const-oid",
+      "version": "0.10.3",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "cookie",
+      "version": "0.18.3",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "core_detect",
+      "version": "1.0.0",
+      "licenseExpression": "MIT/Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "cpufeatures",
+      "version": "0.2.17",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "cpufeatures",
+      "version": "0.3.1",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "crc32fast",
+      "version": "1.5.6",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "crossbeam-channel",
+      "version": "0.5.17",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "crossbeam-utils",
+      "version": "0.8.23",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "crypto-common",
+      "version": "0.1.7",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "crypto-common",
+      "version": "0.2.2",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "cssparser",
+      "version": "0.38.0",
+      "licenseExpression": "MPL-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "cssparser-macros",
+      "version": "0.7.1",
+      "licenseExpression": "MPL-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "ctor",
+      "version": "1.0.14",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "ctr",
+      "version": "0.9.2",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "darling",
+      "version": "0.24.1",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "darling_core",
+      "version": "0.24.1",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "darling_macro",
+      "version": "0.24.1",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "deranged",
+      "version": "0.5.9",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "derive_more",
+      "version": "2.1.1",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "derive_more-impl",
+      "version": "2.1.1",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "digest",
+      "version": "0.10.7",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "digest",
+      "version": "0.11.3",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "dirs",
+      "version": "7.0.0",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "dirs-sys",
+      "version": "0.5.0",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "displaydoc",
+      "version": "0.2.7",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "dom_query",
+      "version": "0.30.0",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "dpi",
+      "version": "0.1.2",
+      "licenseExpression": "Apache-2.0 AND MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "dtoa",
+      "version": "1.0.11",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "dtoa-short",
+      "version": "0.3.5",
+      "licenseExpression": "MPL-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "dunce",
+      "version": "1.0.5",
+      "licenseExpression": "CC0-1.0 OR MIT-0 OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "dyn-clone",
+      "version": "1.0.20",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "embed-resource",
+      "version": "3.0.12",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "encoding_rs",
+      "version": "0.8.44",
+      "licenseExpression": "(Apache-2.0 OR MIT) AND BSD-3-Clause",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "equivalent",
+      "version": "1.0.3",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "erased-serde",
+      "version": "0.4.11",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "fallible-iterator",
+      "version": "0.3.0",
+      "licenseExpression": "MIT/Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "fallible-streaming-iterator",
+      "version": "0.1.9",
+      "licenseExpression": "MIT/Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "fastrand",
+      "version": "2.5.0",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "fdeflate",
+      "version": "0.3.7",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "find-msvc-tools",
+      "version": "0.1.16",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "flate2",
+      "version": "1.1.11",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "fnv",
+      "version": "1.0.7",
+      "licenseExpression": "Apache-2.0 / MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "foldhash",
+      "version": "0.2.0",
+      "licenseExpression": "Zlib",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "form_urlencoded",
+      "version": "1.2.3",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "fs_extra",
+      "version": "1.3.0",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "futures-channel",
+      "version": "0.3.34",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "futures-core",
+      "version": "0.3.34",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "futures-io",
+      "version": "0.3.34",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "futures-macro",
+      "version": "0.3.34",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "futures-sink",
+      "version": "0.3.34",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "futures-task",
+      "version": "0.3.34",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "futures-util",
+      "version": "0.3.34",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": true,
+      "targetRestrictions": []
+    },
+    {
+      "name": "generic-array",
+      "version": "0.14.7",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "getrandom",
+      "version": "0.2.17",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "getrandom",
+      "version": "0.3.4",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "getrandom",
+      "version": "0.4.3",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": false,
+      "targetRestrictions": []
+    },
+    {
+      "name": "ghash",
+      "version": "0.5.1",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "glob",
+      "version": "0.3.4",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "h2",
+      "version": "0.4.21",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "hashbrown",
+      "version": "0.12.3",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "hashbrown",
+      "version": "0.17.2",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "hashlink",
+      "version": "0.12.2",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "heck",
+      "version": "0.5.0",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "hex",
+      "version": "0.4.3",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "html5ever",
+      "version": "0.40.1",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "http",
+      "version": "1.5.0",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "http-body",
+      "version": "1.1.0",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "http-body-util",
+      "version": "0.1.5",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "http-range-header",
+      "version": "0.4.2",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "httparse",
+      "version": "1.10.1",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "httpdate",
+      "version": "1.0.3",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "hybrid-array",
+      "version": "0.4.15",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "hyper",
+      "version": "1.13.0",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "hyper-rustls",
+      "version": "0.27.10",
+      "licenseExpression": "Apache-2.0 OR ISC OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "hyper-util",
+      "version": "0.1.21",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "ico",
+      "version": "0.6.0",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "icu_collections",
+      "version": "2.4.0",
+      "licenseExpression": "Unicode-3.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "icu_locale_core",
+      "version": "2.4.0",
+      "licenseExpression": "Unicode-3.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "icu_normalizer",
+      "version": "2.4.0",
+      "licenseExpression": "Unicode-3.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "icu_normalizer_data",
+      "version": "2.4.0",
+      "licenseExpression": "Unicode-3.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "icu_properties",
+      "version": "2.4.0",
+      "licenseExpression": "Unicode-3.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "icu_properties_data",
+      "version": "2.4.0",
+      "licenseExpression": "Unicode-3.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "icu_provider",
+      "version": "2.4.0",
+      "licenseExpression": "Unicode-3.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "ident_case",
+      "version": "1.0.1",
+      "licenseExpression": "MIT/Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "idna",
+      "version": "1.1.0",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "idna_adapter",
+      "version": "1.2.2",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "image",
+      "version": "0.25.10",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": false,
+      "targetRestrictions": []
+    },
+    {
+      "name": "image-webp",
+      "version": "0.2.4",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "indexmap",
+      "version": "1.9.3",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "indexmap",
+      "version": "2.14.2",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "infer",
+      "version": "0.22.0",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "inout",
+      "version": "0.1.4",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "ipnet",
+      "version": "2.12.3",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "itoa",
+      "version": "1.0.19",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "jiff",
+      "version": "0.2.46",
+      "licenseExpression": "Unlicense OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "jiff",
+      "version": "1.0.3",
+      "licenseExpression": "Unlicense OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "jiff-core",
+      "version": "0.1.8",
+      "licenseExpression": "Unlicense OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "jiff-core",
+      "version": "1.0.2",
+      "licenseExpression": "Unlicense OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "jiff-tzdb",
+      "version": "0.1.10",
+      "licenseExpression": "Unlicense OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "jiff-tzdb",
+      "version": "1.0.0",
+      "licenseExpression": "Unlicense OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "jiff-tzdb-platform",
+      "version": "0.1.3",
+      "licenseExpression": "Unlicense OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "jiff-tzdb-platform",
+      "version": "1.0.0",
+      "licenseExpression": "Unlicense OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "jobserver",
+      "version": "0.1.35",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "json-patch",
+      "version": "5.0.0",
+      "licenseExpression": "MIT/Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "jsonptr",
+      "version": "0.8.2",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "keyboard-types",
+      "version": "0.8.3",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "libc",
+      "version": "0.2.191",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "libsqlite3-sys",
+      "version": "0.40.0",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "litemap",
+      "version": "0.8.3",
+      "licenseExpression": "Unicode-3.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "lock_api",
+      "version": "0.4.14",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "log",
+      "version": "0.4.35",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "lru-slab",
+      "version": "0.1.3",
+      "licenseExpression": "MIT OR Apache-2.0 OR Zlib",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "markup5ever",
+      "version": "0.40.0",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "matchit",
+      "version": "0.8.4",
+      "licenseExpression": "MIT AND BSD-3-Clause",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "memchr",
+      "version": "2.8.3",
+      "licenseExpression": "Unlicense OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "mime",
+      "version": "0.3.18",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "mime_guess",
+      "version": "2.0.5",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "miniz_oxide",
+      "version": "0.8.9",
+      "licenseExpression": "MIT OR Zlib OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "miniz_oxide",
+      "version": "0.9.1",
+      "licenseExpression": "MIT OR Zlib OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "mio",
+      "version": "1.2.5",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "development-test"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "moxcms",
+      "version": "0.8.1",
+      "licenseExpression": "BSD-3-Clause OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "muda",
+      "version": "0.22.0",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "multiversion_no_op",
+      "version": "1.0.0",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "new_debug_unreachable",
+      "version": "1.0.6",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "num-conv",
+      "version": "0.2.2",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "num-traits",
+      "version": "0.2.19",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "once_cell",
+      "version": "1.21.4",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "opaque-debug",
+      "version": "0.3.1",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "openssl-src",
+      "version": "300.6.1+3.6.3",
+      "licenseExpression": "MIT/Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "openssl-sys",
+      "version": "0.9.118",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "option-ext",
+      "version": "0.2.0",
+      "licenseExpression": "MPL-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "os_info",
+      "version": "3.15.0",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "parking_lot",
+      "version": "0.12.5",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "parking_lot_core",
+      "version": "0.9.12",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "password-hash",
+      "version": "0.5.0",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "percent-encoding",
+      "version": "2.3.2",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "phf",
+      "version": "0.14.0",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "phf_codegen",
+      "version": "0.14.0",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "phf_generator",
+      "version": "0.14.0",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "phf_macros",
+      "version": "0.14.0",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "phf_shared",
+      "version": "0.14.0",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "pin-project-lite",
+      "version": "0.2.18",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "development-test"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "pkg-config",
+      "version": "0.3.34",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "plist",
+      "version": "1.10.5",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "png",
+      "version": "0.18.1",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "polyval",
+      "version": "0.6.2",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "potential_utf",
+      "version": "0.1.6",
+      "licenseExpression": "Unicode-3.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "powerfmt",
+      "version": "0.2.1",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "precomputed-hash",
+      "version": "0.1.1",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "proc-macro2",
+      "version": "1.0.107",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time",
+        "development-test"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "pxfm",
+      "version": "0.1.30",
+      "licenseExpression": "BSD-3-Clause OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "quick-error",
+      "version": "2.0.1",
+      "licenseExpression": "MIT/Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "quick-xml",
+      "version": "0.42.0",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "quinn",
+      "version": "0.11.12",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "quinn-proto",
+      "version": "0.11.19",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "quinn-udp",
+      "version": "0.5.16",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "quote",
+      "version": "1.0.47",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time",
+        "development-test"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "rand",
+      "version": "0.10.4",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "rand_core",
+      "version": "0.10.1",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "rand_core",
+      "version": "0.6.4",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "rand_pcg",
+      "version": "0.10.3",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "raw-window-handle",
+      "version": "0.6.2",
+      "licenseExpression": "MIT OR Apache-2.0 OR Zlib",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "ref-cast",
+      "version": "1.0.27",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "ref-cast-impl",
+      "version": "1.0.27",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "regex",
+      "version": "1.13.2",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "regex-automata",
+      "version": "0.4.19",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "regex-syntax",
+      "version": "0.8.12",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "reqwest",
+      "version": "0.13.5",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": true,
+      "targetRestrictions": []
+    },
+    {
+      "name": "rfd",
+      "version": "0.17.2",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": true,
+      "targetRestrictions": [
+        "cfg(windows)"
+      ]
+    },
+    {
+      "name": "ring",
+      "version": "0.17.14",
+      "licenseExpression": "Apache-2.0 AND ISC",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "rusqlite",
+      "version": "0.43.0",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": false,
+      "targetRestrictions": []
+    },
+    {
+      "name": "rustc_version",
+      "version": "0.4.1",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "rustc-hash",
+      "version": "2.1.3",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "rustls",
+      "version": "0.23.48",
+      "licenseExpression": "Apache-2.0 OR ISC OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "rustls-pki-types",
+      "version": "1.16.0",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "rustls-platform-verifier",
+      "version": "0.7.1",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "rustls-webpki",
+      "version": "0.103.17",
+      "licenseExpression": "ISC",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "rustversion",
+      "version": "1.0.23",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "ryu",
+      "version": "1.0.23",
+      "licenseExpression": "Apache-2.0 OR BSL-1.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "same-file",
+      "version": "1.0.6",
+      "licenseExpression": "Unlicense/MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "schemars",
+      "version": "0.8.22",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "schemars",
+      "version": "0.9.0",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "schemars",
+      "version": "1.2.3",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "schemars_derive",
+      "version": "0.8.22",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "scopeguard",
+      "version": "1.2.0",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "selectors",
+      "version": "0.41.0",
+      "licenseExpression": "MPL-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "semver",
+      "version": "1.0.28",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "serde",
+      "version": "1.0.229",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time",
+        "development-test"
+      ],
+      "directOptional": false,
+      "targetRestrictions": []
+    },
+    {
+      "name": "serde_core",
+      "version": "1.0.229",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time",
+        "development-test"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "serde_derive",
+      "version": "1.0.229",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time",
+        "development-test"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "serde_derive_internals",
+      "version": "0.29.1",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "serde_json",
+      "version": "1.0.154",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": false,
+      "targetRestrictions": []
+    },
+    {
+      "name": "serde_path_to_error",
+      "version": "0.1.20",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "serde_repr",
+      "version": "0.1.21",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "serde_spanned",
+      "version": "1.1.3",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "serde_urlencoded",
+      "version": "0.7.1",
+      "licenseExpression": "MIT/Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "serde_with",
+      "version": "3.25.0",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "serde_with_macros",
+      "version": "3.25.0",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "serde-untagged",
+      "version": "0.1.9",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "serialize-to-javascript",
+      "version": "0.1.2",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "serialize-to-javascript-impl",
+      "version": "0.1.2",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "servo_arc",
+      "version": "0.5.0",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "sha2",
+      "version": "0.11.2",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": false,
+      "targetRestrictions": []
+    },
+    {
+      "name": "shlex",
+      "version": "2.0.1",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "simd-adler32",
+      "version": "0.3.10",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "simdutf8",
+      "version": "0.1.5",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "siphasher",
+      "version": "1.0.4",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "slab",
+      "version": "0.4.12",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "smallvec",
+      "version": "1.16.6",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "socket2",
+      "version": "0.6.5",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "development-test"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "softbuffer",
+      "version": "0.4.8",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "sqlcipher-src",
+      "version": "420.0.0+sqlcipher-4.20.0-sqlite-3.54.1-libtomcrypt-1.18.2",
+      "licenseExpression": "MIT AND BSD-3-Clause AND blessing AND WTFPL",
+      "sourceType": "registry",
+      "scope": [
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "stable_deref_trait",
+      "version": "1.2.1",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "static_vcruntime",
+      "version": "3.0.0",
+      "licenseExpression": "MIT OR Apache-2.0 OR Zlib",
+      "sourceType": "registry",
+      "scope": [
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "string_cache",
+      "version": "0.11.0",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "string_cache_codegen",
+      "version": "0.11.2",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "strsim",
+      "version": "0.11.1",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "subtle",
+      "version": "2.6.1",
+      "licenseExpression": "BSD-3-Clause",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": true,
+      "targetRestrictions": []
+    },
+    {
+      "name": "syn",
+      "version": "2.0.119",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "syn",
+      "version": "3.0.10",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time",
+        "development-test"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "sync_wrapper",
+      "version": "1.0.2",
+      "licenseExpression": "Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "synstructure",
+      "version": "0.14.0",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tao",
+      "version": "0.38.0",
+      "licenseExpression": "Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tauri",
+      "version": "2.13.0",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": true,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tauri-build",
+      "version": "2.8.0",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "build-time"
+      ],
+      "directOptional": true,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tauri-codegen",
+      "version": "2.8.0",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tauri-macros",
+      "version": "2.8.0",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tauri-plugin",
+      "version": "2.8.0",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tauri-plugin-autostart",
+      "version": "2.7.0",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": true,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tauri-plugin-single-instance",
+      "version": "2.5.5",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": true,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tauri-runtime",
+      "version": "2.13.0",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tauri-runtime-wry",
+      "version": "2.13.0",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tauri-utils",
+      "version": "2.11.0",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tauri-winres",
+      "version": "0.3.7",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tempfile",
+      "version": "3.27.0",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": false,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tendril",
+      "version": "0.5.1",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "thiserror",
+      "version": "2.0.21",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "thiserror-impl",
+      "version": "2.0.21",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "time",
+      "version": "0.3.55",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "time-core",
+      "version": "0.1.9",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "time-macros",
+      "version": "0.2.32",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tinystr",
+      "version": "0.8.5",
+      "licenseExpression": "Unicode-3.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tinyvec",
+      "version": "1.13.3",
+      "licenseExpression": "Zlib OR Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tokio",
+      "version": "1.54.1",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "development-test"
+      ],
+      "directOptional": true,
+      "targetRestrictions": [
+        "cfg(windows)"
+      ]
+    },
+    {
+      "name": "tokio-macros",
+      "version": "2.7.2",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "development-test"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tokio-rustls",
+      "version": "0.26.6",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tokio-util",
+      "version": "0.7.20",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "toml",
+      "version": "1.2.3+spec-1.1.0",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "toml_datetime",
+      "version": "1.1.3+spec-1.1.0",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "toml_parser",
+      "version": "1.1.7+spec-1.1.0",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "toml_writer",
+      "version": "1.2.0+spec-1.1.0",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tower",
+      "version": "0.5.3",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tower-http",
+      "version": "0.6.11",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": true,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tower-layer",
+      "version": "0.3.3",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tower-service",
+      "version": "0.3.3",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tracing",
+      "version": "0.1.44",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tracing-attributes",
+      "version": "0.1.31",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tracing-core",
+      "version": "0.1.36",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "tray-icon",
+      "version": "0.27.0",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "try-lock",
+      "version": "0.2.5",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "typeid",
+      "version": "1.0.3",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "typenum",
+      "version": "1.20.1",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "unicase",
+      "version": "2.10.0",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "unicode-ident",
+      "version": "1.0.27",
+      "licenseExpression": "(MIT OR Apache-2.0) AND Unicode-3.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time",
+        "development-test"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "unicode-segmentation",
+      "version": "1.13.3",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "universal-hash",
+      "version": "0.5.1",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "untrusted",
+      "version": "0.9.0",
+      "licenseExpression": "ISC",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "url",
+      "version": "2.5.9",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": false,
+      "targetRestrictions": []
+    },
+    {
+      "name": "urlpattern",
+      "version": "0.6.0",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "utf_types",
+      "version": "1.0.0",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "utf8_iter",
+      "version": "1.1.0",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "uuid",
+      "version": "1.29.3",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": false,
+      "targetRestrictions": []
+    },
+    {
+      "name": "vcpkg",
+      "version": "0.2.15",
+      "licenseExpression": "MIT/Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "version_check",
+      "version": "0.9.5",
+      "licenseExpression": "MIT/Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "vswhom",
+      "version": "0.1.0",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "vswhom-sys",
+      "version": "0.1.3",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "walkdir",
+      "version": "2.5.1",
+      "licenseExpression": "Unlicense/MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "want",
+      "version": "0.3.2",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "web_atoms",
+      "version": "0.3.0",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "web-time",
+      "version": "1.1.0",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "webview2-com",
+      "version": "0.39.1",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "webview2-com-macros",
+      "version": "0.8.1",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "webview2-com-sys",
+      "version": "0.39.1",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "winapi-util",
+      "version": "0.1.11",
+      "licenseExpression": "Unlicense OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "window-vibrancy",
+      "version": "0.8.1",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "windows",
+      "version": "0.62.2",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": true,
+      "targetRestrictions": [
+        "cfg(windows)"
+      ]
+    },
+    {
+      "name": "windows-collections",
+      "version": "0.3.2",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "windows-core",
+      "version": "0.62.2",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "windows-future",
+      "version": "0.3.2",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "windows-implement",
+      "version": "0.60.2",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "windows-interface",
+      "version": "0.59.3",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "windows-link",
+      "version": "0.2.1",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time",
+        "development-test"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "windows-numerics",
+      "version": "0.3.1",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "windows-registry",
+      "version": "0.6.1",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "windows-result",
+      "version": "0.4.1",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "windows-strings",
+      "version": "0.5.1",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "windows-sys",
+      "version": "0.61.2",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time",
+        "development-test"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "windows-threading",
+      "version": "0.2.1",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "windows-version",
+      "version": "0.1.7",
+      "licenseExpression": "MIT OR Apache-2.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "winnow",
+      "version": "1.0.5",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "winreg",
+      "version": "0.56.0",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "writeable",
+      "version": "0.6.4",
+      "licenseExpression": "Unicode-3.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "wry",
+      "version": "0.58.2",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "yoke",
+      "version": "0.8.4",
+      "licenseExpression": "Unicode-3.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "yoke-derive",
+      "version": "0.8.4",
+      "licenseExpression": "Unicode-3.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "zerofrom",
+      "version": "0.1.8",
+      "licenseExpression": "Unicode-3.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "zerofrom-derive",
+      "version": "0.1.8",
+      "licenseExpression": "Unicode-3.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "zeroize",
+      "version": "1.9.2",
+      "licenseExpression": "Apache-2.0 OR MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": false,
+      "targetRestrictions": []
+    },
+    {
+      "name": "zerotrie",
+      "version": "0.2.5",
+      "licenseExpression": "Unicode-3.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "zerovec",
+      "version": "0.11.9",
+      "licenseExpression": "Unicode-3.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "zerovec-derive",
+      "version": "0.11.7",
+      "licenseExpression": "Unicode-3.0",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "zlib-rs",
+      "version": "0.6.9",
+      "licenseExpression": "Zlib",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "zmij",
+      "version": "1.0.23",
+      "licenseExpression": "MIT",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime",
+        "build-time"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "zune-core",
+      "version": "0.5.3",
+      "licenseExpression": "MIT OR Apache-2.0 OR Zlib",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    },
+    {
+      "name": "zune-jpeg",
+      "version": "0.5.15",
+      "licenseExpression": "MIT OR Apache-2.0 OR Zlib",
+      "sourceType": "registry",
+      "scope": [
+        "application-runtime"
+      ],
+      "directOptional": null,
+      "targetRestrictions": []
+    }
+  ],
+  "limitations": [
+    "Cargo metadata describes the locked source dependency graph; it does not prove that each crate is linked into any particular binary.",
+    "The all-features Windows target query includes optional feature dependencies and development/build graph records; it is broader than a single default build.",
+    "Cargo license fields are package-declared metadata and are not independently adjudicated legal conclusions.",
+    "No binary artifact or bundled runtime is represented in this inventory."
+  ]
+}

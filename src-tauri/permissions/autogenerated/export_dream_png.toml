@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-export-dream-png"
+description = "Enables the export_dream_png command without any pre-configured scope."
+commands.allow = ["export_dream_png"]
+
+[[permission]]
+identifier = "deny-export-dream-png"
+description = "Denies the export_dream_png command without any pre-configured scope."
+commands.deny = ["export_dream_png"]

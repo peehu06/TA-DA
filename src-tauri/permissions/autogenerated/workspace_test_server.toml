@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-workspace-test-server"
+description = "Enables the workspace_test_server command without any pre-configured scope."
+commands.allow = ["workspace_test_server"]
+
+[[permission]]
+identifier = "deny-workspace-test-server"
+description = "Denies the workspace_test_server command without any pre-configured scope."
+commands.deny = ["workspace_test_server"]

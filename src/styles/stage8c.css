@@ -1,0 +1,229 @@
+/* Mobile refinements for the four existing sanctuary experiences. */
+@media (max-width: 900px), (pointer: coarse) {
+  .page:has(.focus-layout) :is(.focus-panel, .focus-aside, .focus-detail-card),
+  .page:has(.moon-page) :is(.moon-hero, .moon-card),
+  .page:has(.little-page) :is(.little-card, .little-sky),
+  .page:has(.ritual-page) :is(.ritual-panel, .ritual-garden, .ritual-entity) {
+    min-width: 0;
+  }
+
+  .page:has(.focus-layout)
+    :is(
+      .sanctuary-actions .button,
+      .focus-panel .button,
+      .focus-aside .button,
+      .focus-aside .icon-button,
+      .focus-pagination .icon-button
+    ),
+  .page:has(.moon-page) :is(.moon-page .button, .moon-page .icon-button),
+  .page:has(.little-page) :is(.little-page .button, .little-page .icon-button),
+  .page:has(.ritual-page) :is(.ritual-page .button, .ritual-page .icon-button) {
+    min-height: 44px;
+  }
+
+  .page:has(.focus-layout) .focus-presets .button,
+  .page:has(.focus-layout) .focus-sound .button,
+  .page:has(.focus-layout) .focus-sound .text-link {
+    min-width: 0;
+    min-height: 44px;
+    white-space: normal;
+  }
+
+  .page:has(.focus-layout) .focus-controls {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .page:has(.focus-layout) .focus-controls .button {
+    min-width: 0;
+    min-height: 46px;
+    padding-inline: 6px;
+    white-space: normal;
+  }
+
+  .page:has(.focus-layout) .focus-form :is(input, select) {
+    min-width: 0;
+    min-height: 44px;
+    font-size: 16px;
+  }
+
+  .page:has(.moon-page) .moon-hero {
+    min-height: 0;
+    padding: clamp(16px, 4vw, 26px);
+  }
+
+  .page:has(.moon-page) .moon-presets {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 7px;
+  }
+
+  .page:has(.moon-page) .moon-presets .button,
+  .page:has(.moon-page) .moon-actions .button,
+  .page:has(.moon-page) .moon-start-row > .button {
+    min-width: 0;
+    min-height: 44px;
+    padding-inline: 8px;
+    white-space: normal;
+  }
+
+  .page:has(.moon-page) .moon-field :is(input, select) {
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+    min-height: 44px;
+    font-size: 16px;
+  }
+
+  .page:has(.moon-page) .moon-start-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: stretch;
+  }
+
+  .page:has(.moon-page) .moon-check {
+    min-height: 44px;
+  }
+
+  .page:has(.moon-page) .moon-page input[type="range"] {
+    min-height: 44px;
+  }
+
+  .page:has(.moon-page) .moon-scene-controls > label select {
+    min-height: 44px;
+    font-size: 16px;
+  }
+
+  .page:has(.little-page) .little-section-picker {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.25rem), 1fr));
+    align-items: stretch;
+  }
+
+  .page:has(.little-page) .little-section-picker .button {
+    justify-content: flex-start;
+    min-width: 0;
+    min-height: 48px;
+    padding-inline: 10px;
+    text-align: start;
+    white-space: normal;
+  }
+
+  .page:has(.little-page) .little-find-star {
+    width: 48px;
+    height: 48px;
+  }
+
+  .page:has(.little-page) :is(.little-support summary, .little-record summary) {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .page:has(.little-page) .little-activity-option.button {
+    min-height: 112px;
+  }
+
+  .page:has(.ritual-page) .ritual-hero > div:first-child,
+  .page:has(.ritual-page) .ritual-panel header > div,
+  .page:has(.ritual-page) .ritual-garden header > div {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .page:has(.ritual-page) .ritual-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+  }
+
+  .page:has(.ritual-page) .ritual-tabs > .button,
+  .page:has(.ritual-page) .ritual-actions .button,
+  .page:has(.ritual-page) .ritual-bloom-controls .button {
+    min-width: 0;
+    min-height: 44px;
+    white-space: normal;
+  }
+
+  .page:has(.ritual-page) .ritual-tabs > .button {
+    padding-inline: 8px;
+    text-align: center;
+  }
+
+  .page:has(.ritual-page) .ritual-weekdays label {
+    min-height: 44px;
+  }
+
+  .page:has(.ritual-page) .ritual-icon-choices > button,
+  .page:has(.ritual-page) .ritual-calendar-nav > button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .page:has(.ritual-page) .ritual-history > summary {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+  }
+
+  .page:has(.moon-page) .moon-history-mood > summary {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+  }
+
+  .page:has(.moon-page) .moon-day {
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 359px) {
+  .page:has(.focus-layout) .focus-controls {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .page:has(.moon-page) .moon-presets {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .page:has(.little-page) .little-section-picker {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (orientation: landscape) and (max-height: 540px) and (max-width: 900px) {
+  .page:has(.focus-layout) .garden-face {
+    min-height: 250px;
+  }
+
+  .page:has(.little-page) .little-game-sky {
+    min-height: 210px;
+  }
+}
+
+@media (orientation: landscape) and (max-height: 540px) and (min-width: 721px) and (max-width: 900px) {
+  .page:has(.moon-page) .moon-hero {
+    grid-template-columns: minmax(0, 1fr) minmax(150px, 0.62fr);
+    gap: 8px;
+  }
+
+  .page:has(.moon-page) .moon-vista > svg {
+    max-height: 205px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page:has(.focus-layout) .constellation-star.new-star,
+  .page:has(.ritual-page) .ritual-petal {
+    animation: none;
+    transition: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .page:has(.little-page) .little-find-star,
+  .page:has(.ritual-page) .ritual-tabs > .button {
+    border: 1px solid ButtonText;
+  }
+}

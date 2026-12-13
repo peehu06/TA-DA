@@ -1,0 +1,10 @@
+
+TA-DA Moonlight Meditation audio
+
+Rain, forest, ocean, soft wind, and night ambience are original procedural
+recordings synthesized for TA-DA. No third-party audio samples are used.
+
+SPDX-License-Identifier: CC0-1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The source generator is scripts/generate-meditation-audio.py.

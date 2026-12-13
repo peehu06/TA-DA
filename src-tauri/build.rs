@@ -1,0 +1,55 @@
+#[cfg(not(feature = "desktop"))]
+fn main() {}
+
+#[cfg(feature = "desktop")]
+fn main() {
+    tauri_build::try_build(tauri_build::Attributes::new().app_manifest(
+        tauri_build::AppManifest::new().commands(&[
+            "list_tasks",
+            "save_task",
+            "complete_task",
+            "delete_task",
+            "get_preferences",
+            "set_preferences",
+            "update_preference_image",
+            "preference_image",
+            "update_focus",
+            "reminders_data",
+            "update_reminders",
+            "learning_data",
+            "update_learning",
+            "learning_attachment",
+            "update_meditation",
+            "update_comfort",
+            "update_dreamscape",
+            "update_rituals",
+            "update_planner",
+            "journey_data",
+            "journey_private",
+            "export_journey_csv",
+            "print_journey",
+            "ritual_image",
+            "save_dream_layout",
+            "import_dream_image",
+            "dream_asset",
+            "export_dream_png",
+            "set_dream_presentation",
+            "reminder_desktop",
+            "desktop_window",
+            "desktop_data",
+            "activity_status",
+            "activity_report",
+            "workspace_get_status",
+            "workspace_test_server",
+            "workspace_connect",
+            "workspace_use_standalone",
+            "workspace_forget_credential",
+            "workspace_sign_out",
+            "workspace_call",
+            "workspace_timer",
+            "workspace_cancel_request",
+            "workspace_cancel_requests",
+        ]),
+    ))
+    .expect("could not build TA-DA permissions");
+}

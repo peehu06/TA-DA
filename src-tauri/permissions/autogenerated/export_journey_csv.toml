@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-export-journey-csv"
+description = "Enables the export_journey_csv command without any pre-configured scope."
+commands.allow = ["export_journey_csv"]
+
+[[permission]]
+identifier = "deny-export-journey-csv"
+description = "Denies the export_journey_csv command without any pre-configured scope."
+commands.deny = ["export_journey_csv"]

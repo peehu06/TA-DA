@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-update-rituals"
+description = "Enables the update_rituals command without any pre-configured scope."
+commands.allow = ["update_rituals"]
+
+[[permission]]
+identifier = "deny-update-rituals"
+description = "Denies the update_rituals command without any pre-configured scope."
+commands.deny = ["update_rituals"]

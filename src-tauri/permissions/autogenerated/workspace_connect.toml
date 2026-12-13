@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-workspace-connect"
+description = "Enables the workspace_connect command without any pre-configured scope."
+commands.allow = ["workspace_connect"]
+
+[[permission]]
+identifier = "deny-workspace-connect"
+description = "Denies the workspace_connect command without any pre-configured scope."
+commands.deny = ["workspace_connect"]

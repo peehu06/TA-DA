@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-print-journey"
+description = "Enables the print_journey command without any pre-configured scope."
+commands.allow = ["print_journey"]
+
+[[permission]]
+identifier = "deny-print-journey"
+description = "Denies the print_journey command without any pre-configured scope."
+commands.deny = ["print_journey"]

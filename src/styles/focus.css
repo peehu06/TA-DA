@@ -1,0 +1,292 @@
+.focus-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: var(--gap);
+  align-items: start;
+}
+.focus-aside {
+  display: grid;
+  gap: 14px;
+}
+.focus-panel {
+  overflow: hidden;
+}
+.focus-face {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  padding: 24px 16px 20px;
+  border-bottom: 1px solid var(--line);
+  background:
+    radial-gradient(
+      ellipse at 50% 38%,
+      color-mix(in srgb, var(--accent) 20%, transparent),
+      transparent 70%
+    ),
+    var(--surface);
+}
+.focus-phase,
+.focus-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  width: fit-content;
+  border-radius: 999px;
+  background: var(--surface-raised);
+  border: 1px solid var(--line);
+  padding: 5px 10px;
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 12px;
+}
+.focus-dial {
+  position: relative;
+  display: grid;
+  grid-template-rows: 1fr auto auto 1fr;
+  justify-items: center;
+  width: min(100%, 222px);
+  aspect-ratio: 1;
+  padding: 0 15px;
+}
+.focus-dial > svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.focus-dial circle {
+  fill: none;
+}
+.focus-ring-outer {
+  stroke: var(--line-strong);
+  stroke-dasharray: 1 6;
+  stroke-linecap: round;
+}
+.focus-ring-track {
+  stroke: var(--line);
+  stroke-width: 3;
+}
+.focus-ring-progress {
+  stroke: var(--accent);
+  stroke-width: 3;
+  stroke-linecap: round;
+  transition: stroke-dasharray 250ms linear;
+}
+.focus-dial-star {
+  fill: var(--accent);
+  filter: drop-shadow(0 0 5px var(--accent));
+}
+.focus-clock {
+  grid-row: 2;
+  font: 500 clamp(2.65rem, 5vw, 3.9rem)/1 var(--font-display);
+  font-variant-numeric: lining-nums tabular-nums;
+  letter-spacing: -0.055em;
+  color: var(--text);
+}
+.focus-clock-state {
+  grid-row: 3;
+  margin-top: 5px;
+  color: var(--muted);
+}
+.focus-current-task {
+  color: var(--text);
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+.focus-form {
+  padding: 16px 18px 13px;
+}
+.focus-form > fieldset {
+  min-width: 0;
+}
+.focus-presets,
+.focus-controls,
+.focus-sound {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.focus-presets .button[aria-pressed="true"],
+.focus-sound .button[aria-pressed="true"] {
+  background: var(--surface-hover);
+  box-shadow: inset 0 -2px var(--accent);
+}
+.focus-sound {
+  padding: 0 18px 16px;
+  align-items: center;
+  gap: 8px 12px;
+}
+.focus-sound .button,
+.focus-presets .button {
+  min-height: 33px;
+  padding: 4px 10px;
+}
+.constellation-card,
+.focus-detail-card {
+  padding: 17px;
+}
+.constellation-card .card-heading {
+  align-items: center;
+  flex-wrap: wrap;
+}
+.constellation-sky {
+  width: 100%;
+  min-height: 120px;
+  overflow: hidden;
+  margin-top: 13px;
+  border: 1px solid var(--hero-line);
+  border-radius: 14px;
+  background: var(--hero-bg);
+}
+.constellation-sky svg {
+  display: block;
+  width: 100%;
+}
+.constellation-horizon {
+  fill: var(--text);
+  opacity: 0.1;
+}
+.constellation-horizon.far {
+  opacity: 0.16;
+}
+.background-star {
+  fill: #fff4da;
+  opacity: 0.72;
+}
+.constellation-line {
+  stroke: #f7e1ff;
+  stroke-dasharray: 3 5;
+  opacity: 0.37;
+}
+.constellation-line.lit {
+  stroke-dasharray: none;
+  opacity: 0.94;
+}
+.constellation-star {
+  fill: #ffe7fa;
+  opacity: 0.55;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.constellation-star.lit {
+  fill: #fff2c8;
+  filter: drop-shadow(0 0 4px #ffeaaf);
+  opacity: 1;
+}
+:root[data-theme="light"] .constellation-line {
+  stroke: #623582;
+}
+:root[data-theme="light"] .constellation-star {
+  fill: #623582;
+}
+:root[data-theme="light"] .constellation-star.lit {
+  fill: #fff2c8;
+  stroke: #673864;
+  stroke-width: 1.1;
+}
+.constellation-star.new-star {
+  animation: focus-star-bloom 680ms ease-out both;
+}
+@keyframes focus-star-bloom {
+  0% {
+    transform: scale(0.45);
+    opacity: 0.4;
+  }
+  55% {
+    transform: scale(1.55);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+.constellation-caption {
+  margin-top: 9px;
+  font-size: 12px;
+}
+.focus-next {
+  padding: 13px 17px;
+  color: var(--muted);
+}
+.focus-next p {
+  min-height: 1.5em;
+}
+.focus-totals {
+  display: flex;
+  gap: 15px;
+  margin: 13px 0;
+}
+.focus-totals div {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+  flex: 1;
+  padding: 9px;
+  border-radius: var(--radius-control);
+  background: var(--surface-raised);
+}
+.focus-totals strong {
+  color: var(--text);
+  font: 500 1.35rem/1.2 var(--font-display);
+}
+.focus-totals span,
+.focus-pagination span {
+  color: var(--muted);
+  font-size: 12px;
+}
+.focus-detail-card .chart-track {
+  height: 64px;
+}
+.focus-history {
+  margin-top: 10px;
+}
+.focus-history li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line);
+}
+.focus-history li:last-child {
+  border-bottom: 0;
+}
+.focus-history li div {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.focus-history li strong {
+  color: var(--text);
+}
+.focus-history li div span {
+  color: var(--muted);
+  font-size: 12px;
+}
+.focus-history .focus-pill {
+  flex: none;
+}
+.focus-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  margin-top: 8px;
+  gap: 5px;
+}
+.focus-pagination span {
+  margin-right: 5px;
+}
+
+@media (max-width: 920px) {
+  .focus-layout {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+}
+@media (max-width: 650px) {
+  .focus-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

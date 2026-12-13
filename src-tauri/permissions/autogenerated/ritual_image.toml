@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-ritual-image"
+description = "Enables the ritual_image command without any pre-configured scope."
+commands.allow = ["ritual_image"]
+
+[[permission]]
+identifier = "deny-ritual-image"
+description = "Denies the ritual_image command without any pre-configured scope."
+commands.deny = ["ritual_image"]

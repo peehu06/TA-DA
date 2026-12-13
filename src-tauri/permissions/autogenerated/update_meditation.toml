@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-update-meditation"
+description = "Enables the update_meditation command without any pre-configured scope."
+commands.allow = ["update_meditation"]
+
+[[permission]]
+identifier = "deny-update-meditation"
+description = "Denies the update_meditation command without any pre-configured scope."
+commands.deny = ["update_meditation"]

@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-update-planner"
+description = "Enables the update_planner command without any pre-configured scope."
+commands.allow = ["update_planner"]
+
+[[permission]]
+identifier = "deny-update-planner"
+description = "Denies the update_planner command without any pre-configured scope."
+commands.deny = ["update_planner"]

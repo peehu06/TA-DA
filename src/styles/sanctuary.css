@@ -1,0 +1,336 @@
+.sanctuary-heading {
+  align-items: end;
+}
+.sanctuary-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.app-shell.sanctuary-mode {
+  grid-template-columns: minmax(0, 1fr);
+}
+.sanctuary-mode
+  :is(.sidebar, .topbar, .mobile-scrim, .starfield, .studio-background) {
+  display: none !important;
+}
+.sanctuary-mode .main-content {
+  max-width: 56rem;
+}
+.sanctuary-mode .focus-layout {
+  grid-template-columns: minmax(0, 1fr);
+}
+.moon-scene-controls {
+  justify-content: end;
+  align-items: end;
+}
+.moon-scene-controls label:not(.checkbox-label) {
+  display: grid;
+  gap: 4px;
+}
+.sanctuary-moon .moon-clock {
+  letter-spacing: -0.065em;
+}
+.moon-reflection {
+  fill: none;
+  stroke: #e9d8fd;
+  opacity: 0.66;
+  stroke-width: 1.3;
+  stroke-linecap: round;
+}
+.moon-forest {
+  fill: #344858;
+  stroke: #657d86;
+  stroke-width: 0.65;
+}
+.moon-tree-line {
+  stroke: #8b9aa3;
+  opacity: 0.45;
+}
+.sanctuary-moon .moon-track {
+  grid-template-columns: auto minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: 8px;
+  padding: 5px 8px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: var(--surface-raised);
+}
+.sanctuary-moon .moon-track .sticker {
+  width: 30px;
+  height: 30px;
+}
+.moon-calendar-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+.sanctuary-mode
+  .sanctuary-moon
+  :is(.moon-mixer, .moon-earned, .moon-breath .text-link) {
+  display: none;
+}
+:root[data-ambient-paused]
+  .sanctuary-moon
+  :is(.moon-cloud, .moon-sky-stars circle, .moon-celebrate svg) {
+  animation-play-state: paused;
+}
+.sanctuary-scene {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  user-select: none;
+  overflow: hidden;
+}
+.garden-face {
+  position: relative;
+  isolation: isolate;
+  min-height: 310px;
+  justify-content: center;
+}
+.garden-scene {
+  --garden-tint: var(--illustration-lilac);
+  background:
+    radial-gradient(
+      ellipse at 75% 10%,
+      color-mix(in srgb, var(--garden-tint) 27%, transparent),
+      transparent 55%
+    ),
+    linear-gradient(155deg, var(--surface), var(--surface-raised));
+}
+.garden-scene[data-garden="woodland"] {
+  --garden-tint: var(--green);
+}
+.garden-scene[data-garden="twilight"] {
+  --garden-tint: var(--blush);
+}
+.garden-scene > svg,
+.meditation-scenery > svg {
+  width: 100%;
+  height: 100%;
+}
+.garden-scene > span {
+  position: absolute;
+  opacity: 0.66;
+}
+.garden-hill-distant {
+  fill: color-mix(in srgb, var(--garden-tint) 18%, var(--surface));
+}
+.garden-hill-near {
+  fill: color-mix(in srgb, var(--garden-tint) 9%, var(--surface));
+}
+.garden-path {
+  fill: color-mix(in srgb, var(--starlight) 15%, var(--surface));
+}
+.garden-orbit {
+  fill: none;
+  stroke: var(--garden-tint);
+  stroke-dasharray: 2 5;
+  opacity: 0.65;
+}
+.garden-pinpoints {
+  fill: var(--starlight);
+}
+.focus-seed {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-content: center;
+  margin-top: -10px;
+}
+.focus-seed img {
+  scale: var(--seed-size, 0.38);
+  filter: drop-shadow(
+    0 0 7px color-mix(in srgb, var(--starlight) 70%, transparent)
+  );
+}
+.garden-face[data-garden-motion="true"] .focus-seed img {
+  transition: scale var(--duration-page) ease-out;
+}
+:root:not([data-no-celebration])
+  .garden-face[data-garden-motion="true"]
+  .focus-seed[data-bloom]
+  img {
+  animation: focus-seed-bloom 580ms ease-out both;
+}
+.garden-face[data-garden-paused="true"] .focus-seed img {
+  transition: none;
+}
+@keyframes focus-seed-bloom {
+  0% {
+    scale: 0.55;
+  }
+  58% {
+    scale: 1.18;
+  }
+}
+:root:not([data-effects="off"]):not([data-no-stickers])
+  .garden-scene[data-motion="true"]
+  .garden-drift {
+  animation: studio-float 11s ease-in-out infinite alternate;
+}
+:root[data-ambient-paused] :is(.garden-drift, .focus-seed img) {
+  animation-play-state: paused;
+}
+@media (max-width: 620px) {
+  .sanctuary-heading {
+    flex-direction: column;
+    align-items: start;
+  }
+  .garden-scene > span {
+    scale: 0.67;
+  }
+  .moon-scene-controls {
+    justify-content: start;
+  }
+  .sanctuary-moon .moon-track {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+  .sanctuary-moon .moon-track .moon-volume {
+    grid-column: 1 / -1;
+  }
+}
+@media (forced-colors: active) {
+  .sanctuary-scene,
+  .focus-seed {
+    visibility: hidden;
+  }
+}
+.little-entrance {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 155px;
+  padding: clamp(17px, 3vw, 34px);
+  background: linear-gradient(
+    105deg,
+    var(--surface) 30%,
+    color-mix(in srgb, var(--accent) 13%, var(--surface))
+  );
+}
+.little-entrance .little-scenery {
+  z-index: -1;
+  opacity: 0.36;
+  mask-image: linear-gradient(to right, transparent 26%, black);
+}
+.little-entrance :is(.little-clouds, .little-sparkles) {
+  animation: none;
+}
+.little-release-sky.has-released-star .little-sparkles {
+  opacity: calc(0.4 + var(--release-progress, 0) * 0.6);
+}
+.little-page:not([data-little-motion="still"]) .little-star-shape.is-released {
+  transform: translateY(var(--release-travel, 0px)) scale(var(--release-scale));
+}
+:root[data-ambient-paused] .little-page :is(.little-clouds, .little-sparkles) {
+  animation-play-state: paused;
+}
+.little-garden-ornaments {
+  pointer-events: none;
+  position: absolute;
+  inset: auto 5% 8px;
+  display: flex;
+  justify-content: space-between;
+  opacity: 0.56;
+}
+.little-journal-filters {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  align-items: end;
+}
+.little-journal-filters > label:not(.little-search) {
+  display: grid;
+  gap: 4px;
+}
+.little-record > .sticker {
+  flex: none;
+}
+.little-record time {
+  display: block;
+  font-size: 0.82rem;
+}
+.little-support p {
+  margin-top: 8px;
+}
+@media (max-width: 620px) {
+  .little-journal-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .little-journal-filters > .little-search {
+    grid-column: 1 / -1;
+  }
+  .little-record > .sticker {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .little-page .little-star-shape.is-released {
+    transform: none;
+  }
+}
+@media (forced-colors: active) {
+  .little-entrance .little-scenery {
+    display: none;
+  }
+}
+.ritual-garden-art {
+  position: relative;
+}
+.ritual-landmark {
+  position: absolute;
+  width: clamp(23px, 8%, 52px);
+  height: auto;
+}
+.ritual-lavender {
+  left: 6%;
+  bottom: 10%;
+}
+.ritual-daisy {
+  right: 14%;
+  bottom: 8%;
+}
+.ritual-butterfly {
+  right: 10%;
+  top: 23%;
+}
+.ritual-library-grid[data-shelf-layout="illustrated"] .book-cover {
+  border-inline-start: 5px solid var(--line-strong);
+  background:
+    repeating-linear-gradient(
+      0deg,
+      transparent 0 18px,
+      color-mix(in srgb, var(--line) 35%, transparent) 18px 19px
+    ),
+    linear-gradient(140deg, var(--surface-hover), var(--surface));
+}
+.ritual-cover img.sticker {
+  width: 52%;
+  min-width: 23px;
+  max-width: 68px;
+  height: auto;
+  object-fit: contain;
+}
+.ritual-library-grid[data-shelf-layout="compact"] {
+  grid-template-columns: minmax(0, 1fr);
+}
+.ritual-library-grid[data-shelf-layout="compact"] .ritual-library-card {
+  grid-template-columns: 54px minmax(0, 1fr);
+  align-items: center;
+}
+.ritual-icon-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.ritual-icon-choices [aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--surface-hover);
+}
+.ritual-calendar-grid .ritual-day[data-log-status="rest"] {
+  color: var(--muted);
+  background: var(--surface);
+}
+:root[data-ambient-paused] .ritual-petal {
+  animation-play-state: paused;
+}

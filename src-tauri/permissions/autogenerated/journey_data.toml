@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-journey-data"
+description = "Enables the journey_data command without any pre-configured scope."
+commands.allow = ["journey_data"]
+
+[[permission]]
+identifier = "deny-journey-data"
+description = "Denies the journey_data command without any pre-configured scope."
+commands.deny = ["journey_data"]

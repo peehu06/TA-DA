@@ -1,0 +1,82 @@
+name: Source checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: source-checks-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  windows-checks:
+    runs-on: windows-latest
+    timeout-minutes: 90
+    steps:
+      - name: Check out source without a persistent credential
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+
+      - name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # stable, pinned commit
+        with:
+          toolchain: 1.100.1
+          components: rustfmt
+
+      - name: Configure process-scoped Perl for vendored OpenSSL
+        shell: pwsh
+        run: |
+          $perlPath = (Get-Command perl -ErrorAction Stop).Source
+          "OPENSSL_SRC_PERL=$perlPath" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+
+      - name: Install JavaScript dependencies
+        run: npm ci
+
+      - name: Check generated artwork and local documentation links
+        run: |
+          node scripts/artwork/verify-assets.mjs
+          node scripts/artwork/verify-doc-links.mjs
+
+      - name: Frontend formatting, types, tests, desktop build, and PWA build
+        shell: pwsh
+        run: |
+          npm run format:check
+          npm run typecheck
+          npm test
+          npm run build
+          npm run build:web
+
+      - name: Rust formatting and desktop tests
+        shell: pwsh
+        run: |
+          cargo fmt --manifest-path src-tauri/Cargo.toml --check
+          cargo test --manifest-path src-tauri/Cargo.toml --locked
+          cargo build --manifest-path src-tauri/Cargo.toml --locked
+
+      - name: Shared-server tests and build
+        shell: pwsh
+        run: |
+          cargo test --manifest-path src-tauri/Cargo.toml --locked --no-default-features --features sync-server --lib
+          cargo build --manifest-path src-tauri/Cargo.toml --locked --no-default-features --features sync-server --bin ta-da-sync
+
+      - name: Validate isolated Stage 11E.2 prototype
+        shell: pwsh
+        run: |
+          cargo fmt --manifest-path experiments/stage-11e2-prototype/backend/Cargo.toml --all -- --check
+          cargo test --manifest-path experiments/stage-11e2-prototype/backend/Cargo.toml --locked
+          npm --prefix experiments/stage-11e2-prototype/client run typecheck
+          npm --prefix experiments/stage-11e2-prototype/client run test
+          npm --prefix experiments/stage-11e2-prototype/client run build
+          node --check experiments/stage-11e2-prototype/scripts/http-smoke.mjs

@@ -1,0 +1,24 @@
+/client/dist/
+/client/node_modules/
+/backend/target/
+/backend/data/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Local credentials and diagnostics
+**/.env
+**/.env.*
+!**/.env.example
+*.key
+*.pem
+*.token
+*.log
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+*.sqlite3-journal
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
